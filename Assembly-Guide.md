@@ -122,7 +122,7 @@ You will need:
 | **Quantity** | **Description** | **Ref.** |
 | --- | --- | --- |
 | 2 | [90mm Aluminium Profile](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#90mm-aluminium-profile) | * |
-| 2 | [15x90mm Single Row Plate](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#30x90mm-single-row-plate) | J |
+| 2 | [15x90mm Single Row Plate](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#15x90mm-single-row-plate) | J |
 
 Assemble 1 15x90mm single row plate (J) into top groove of each aluminium profile.
 
@@ -174,8 +174,8 @@ You will need:
 | 1 | 80mm Steel axle | N |
 | 2 | [10mm Clip](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#10mm-clip) | P |
 | 2 | [Gear Wheel](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#gear-wheel) | T |
-| 4 | [Hub (top)](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#top) | Q |
-| 4 | [Hub (bottom)](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#bottom) | Q |
+| 4 | [Hub (top)](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#hub-top) | Q |
+| 4 | [Hub (bottom)](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#hub-bottom) | Q |
 | 4 | [Locking washer](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#locking-washer) | L |
 | 6 | M4 Washers | * |
 | 6 | [V-Axle](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#v-axle) | K |

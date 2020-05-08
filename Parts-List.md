@@ -90,15 +90,13 @@ Hinged block (15x15x45mm)
 
 # Hubs
 
-## Hub
-
-### Top
+### Hub Top
 
 Flat hub 25 (top part)
 
 <img src="assets/images/parts-list/hub_top.png" width="800">
 
-### Bottom
+### Hub Bottom
 
 Flat hub 25 (bottom part)
 
