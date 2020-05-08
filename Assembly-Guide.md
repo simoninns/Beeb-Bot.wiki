@@ -201,11 +201,11 @@ Diagram: Driving wheels assembly:
 
 ### Step 1
 
-Slide the lower front cross member (sub-assembly 1) into the side grooves of the front vertical legs (sub-assembly 3) from the top.  Do not push it to the bottom yet. Make sure that all  four  hinges  are facing the front and the blocks on the vertical legs (sub-assembly 3) are facing inwards as in diagram  3.  Note that  the  Mini-switches should not be attached to the vertical legs at this stage.
+Slide the lower front cross member (sub-assembly 1) into the side grooves of the front vertical legs (sub-assembly 3) from the top.  Do not push it to the bottom yet. Make sure that all four hinges are facing the front and the blocks on the vertical legs (sub-assembly 3) are facing inwards. Note that the mini-switches should not be attached to the vertical legs at this stage.
 
 ### Step 2
 
-Slide the bottom ends of the front vertical legs (sub-assembly 3) into the front of the upper groove on the lower side members (sub-assembly 2). then push the lower front cross member (sub-assembly 1) down to the bottom or the vertical legs. engaging the ends of the Mini-switches in the red building blocks (E). II the building blocks (B) on the vertical legs foul the downward movement, they can be moved slightly to wards the rear.
+Slide the bottom ends of the front vertical legs (sub-assembly 3) into the front of the upper groove on the lower side members (sub-assembly 2). then push the lower front cross member (sub-assembly 1) down to the bottom or the vertical legs, engaging the ends of the mini-switches in the red building blocks (E). If the building blocks (B) on the vertical legs foul the downward movement, they can be moved slightly towards the rear.
 
 Make sure that the vertical legs are flush with the ends of the black inserts in the lower side members. All four lower corners of the Buggy frame should be checked in this way as they are built.
 
@@ -219,32 +219,35 @@ Assemble the lower end of the rear vertical legs (sub-assembly 4) into the upper
 
 ### Step 5
 
-Fit the upper side members (sub-assembly 5) between the front and rear vertical legs. with building  blocks  (A)  also  slid into  the  front legs. The red building plates (J) should be uppermost and should be positioned slightly lower than the ends of the vertical legs.
+Fit the upper side members (sub-assembly 5) between the front and rear vertical legs, with building  blocks (A) also slid into the front legs. The red building plates (J) should be uppermost and should be positioned slightly lower than the ends of the vertical legs.
 
 ### Step 6
 
-Fit the upper front and rear cross members (sub-assembly 6) between the left and right vertical legs, so that the red building plates (J) are uppermost, and slightly lower than the ends of the vertical legs.
-vii) Fit the rear lower member  (sub-assembly  7, ) between  the  left and right lower side members. Slide ii forward a few centimetres.
+Fit the upper front and rear cross members (sub-assembly 6) between the left and right vertical legs, so that the red building plates (J) are uppermost and slightly lower than the ends of the vertical legs.
 
 ### Step 7
 
-Slide the building block (A) on the left rear vertical leg, upwards a couple ol centimetres. Slide the free end of  building plate (J) from sub assembly 8 into the rear groove of the building block.  This can be done by bending the building plate (J) slightly backwards.
+Fit the rear lower member  (sub-assembly 7) between the left and right lower side members. Slide it forward a few centimetres.
 
-Slide the building blocks (A) and building plate (J} down again. engaging the end of the right hand block in the red building block (E) which should be at the bottom of the right rear vertical leg. See diagram 7 for the correct assembly of the ball castor.
+### Step 8
+
+Slide the building block (A) on the left rear vertical leg upwards a couple of centimetres. Slide the free end of building plate (J) from sub assembly 8 into the rear groove of the building block. This can be done by bending the building plate (J) slightly backwards.
+
+Slide the building blocks (A) and building plate (J} down again, engaging the end of the right hand block in the red building block (E) which should be at the bottom of the right rear vertical leg. See the diagram below for the correct assembly of the ball caster.
 
 Diagram: Ball caster assembly:
 
 <img src="assets/images/assembly-guide/10_ball_caster_assembly.png" width="800">
 
-Assemble the corner blocks (C) into the rear inside grooves of the left and right lower side members, and lock to the building blocks above them using the links (F).
+Assemble the corner blocks (C) into the rear inside grooves of the left and right lower side members and lock to the building blocks above them using the links (F).
 
-Insert the two 35mm bolts upwards through the outside holes of the toothed cam and castor (U). (The ball faces downwards.) Fix the clips (P) onto the bolts close against the upper side of the cam.
+Insert the two M4x35mm bolts upwards through the outside holes of the caster holder (U). (The ball faces downwards.) Fix the clips (P) onto the bolts close against the upper side of the caster holder.
 
-Insert the bolts through the grooves in the ends of the building blocks at the rear of the Buggy, and fix  in position  using  washers and nuts. The nuts should be firm, but not over-tighten or damage may result to the clips.
+Insert the bolts through the grooves in the ends of the building blocks at the rear of the Buggy and fix  in position using M4 washers and nuts. The nuts should be firm, but do not over-tighten or damage may result to the clips.
 
-### Step 8
+### Step 9
 
-Fit 2 washers on each axle (sub assembly 9) and insert the wheel sub assemblies into the  axle holes, which are located at  the junction of the front vertical legs and the lower side members. Fit one more washer on each axle, and fix in position using the remaining clips (P) from sub assembly 9. This completes the main chassis assembly.
+Fit 2 washers on each axle (sub assembly 9) and insert the wheel sub assemblies into the axle holes which are located at the junction of the front vertical legs and the lower side members. Fit one more washer on each axle and fix in position using the remaining clips (P) from sub assembly 9. This completes the main chassis assembly.
 
 The wheel track width (centre to centre) should be approximately 164mm. If it is very different from this figure, you have probably assembled the Buggy incorrectly. Finer adjustments can be made when the Buggy is tested.
 
@@ -264,27 +267,27 @@ You will need:
 
 ### Step 1 - Motors and Chains
 
-Loosely assemble a screw and nut with two washers in the hole in the building block (B) at the Junction of the rear vertical legs and the lower side members. one on each side of the Buggy. Make sure that one washer is on each side of the building block.
+Loosely assemble a screw and nut with two washers in the hole in the building block (B) at the junction of the rear vertical legs and the lower side members, one on each side of the Buggy. Make sure that one washer is on each side of the building block.
 
-Insert one of the slotted motor flanges on to the screw between the outside washer and the building block, so that the motor power lead goes diagonally upwards and out through the rear of the Buggy, and the motor spindle is pointing outwards. Fix the motor in position with the other screw, nut and washers, and tighten the screws firmly.
+Insert one of the slotted motor flanges on to the screw between the outside washer and the building block, so that the motor power lead goes diagonally upwards and out through the rear of the Buggy and the motor spindle is pointing outwards. Fix the motor in position with the other screw, nut and washers, and tighten the screws firmly.
 
 Snap the chain links (M) together to make 2 chains of 40 links. Make sure the chain links are all assembled the same way round.
 
-Fit the pinions to the motor spindles with the knurled knob to the outside. Tighten the knob when the pinion is level with the wheel sprocket.
+Fit the cog wheels to the motor spindles with the knurled knob to the outside. Tighten the knob when the cog is level with the gear wheel.
 
 Diagram: Motor mounts:
 
 <img src="assets/images/assembly-guide/12_motors_and_gears.png" width="800">
 
-Fit the chains round both sprocket and pinion and join the ends of the chains together. with the open side of the chain links facing outwards. The drive chains should not be tight but there should be no visible slack.
+Fit the chains round both gear wheels and cogs and join the ends of the chains together with the open side of the chain links facing outwards. The drive chains should not be tight but there should be no visible slack.
 
 ### Step 2 - Bumpers (Building plates (H))
 
-Assembling the bumpers can be a tittle tricky. Put the Buggy upside down with lhe ball castor towards you and the wheels away from you. Fit the right bumper first (on the left as you look at it). The pegs on the building plate go towards the top of the Buggy (now underneath.) Fit the inside hinge to the end peg of  the building plate, best done by bending the building plate slightly backwards . Fit the outside hinge to the third peg from the other end of the building plate.
+Assembling the bumpers can be a tittle tricky. Put the Buggy upside down with lhe ball caster towards you and the wheels away from you. Fit the right bumper first (on the left as you look at it). The pegs on the building plate go towards the top of the Buggy (now underneath). Fit the inside hinge to the end peg of  the building plate, best done by bending the building plate slightly backwards. Fit the outside hinge to the third peg from the other end of the building plate.
 
 The left bumper can now be assembled (on lhe right as you look at it). Fit the inside hinge to the first peg on the building plate. then slide the hinge to your right in order to attach the remaining hinge to the third peg from the end. This is best done by squeezing the building plate and hinge together until the peg can be inserted.
 
-Fit the building blocks (D) on to one of the pegs between the hinges on each bumper. so that when the bumper is pressed, the Mini-switch operates.
+Fit the building blocks (D) on to one of the pegs between the hinges on each bumper so that when the bumper is pressed, the mini-switch operates.
 
 Assembly of the bumpers is complete when the building plates (H) are level with each other with a slight gap in the centre so that each bumper can operate independently.
 
@@ -298,9 +301,7 @@ Diagram: Bumpers (bottom):
 
 ### Step 3 - Miscellaneous
 
-Fit the building blocks (E) to the tops of the vertical legs so that they slide forwards and backwards. Use of these blocks is referred to in the Buggy Operating Instructions.
-
-Fit the Mini-switch lead to the Buggy, by inserting the small, single­ pin plugs into the holes on the underside of the Mini-switches. The pins with the red leads go in the centre holes, the others going in the holes towards the front of the Buggy, grey to the left and yellow to the right. Pass the lead behind the tower front member and out through the front of the Buggy. (See diag. on page 14)
+Fit the building blocks (E) to the tops of the vertical legs so that they slide forwards and backwards. These blocks are used to secure the control PCB in place (by sliding them slightly over the PCB edges).
 
 The Buggy is now complete mechanically.
 
