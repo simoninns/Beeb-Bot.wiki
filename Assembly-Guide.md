@@ -24,7 +24,13 @@ Assemble building block (A) into the centre of the upper groove The groove acros
 
 Assemble the two Mini-switches (N) length-ways into the lower groove, with the actuators facing forwards
 
-Diag. 2 Chassis: Lower front cross member.
+Chassis: Lower front cross member (front):
+
+<img src="assets/images/assembly-guide/1_Lower_front_cross_member_front.png" width="800">
+
+Chassis: Lower front cross member (back):
+
+<img src="assets/images/assembly-guide/1_Lower_front_cross_member_back.png" width="800">
 
 ### Sub-Assembly 2 - Chassis: lower side members Right and Left hand
 
