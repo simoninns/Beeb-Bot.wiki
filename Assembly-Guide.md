@@ -11,11 +11,11 @@ When 15mm links (F) or 30mm links (G) are assembled to an aluminium profile, alw
 You will need:
 | **Quantity** | **Description** | **Ref.** |
 | --- | --- | --- |
-| 1 | 90mm Aluminium Profile | * |
-| 2 | 30mm Block | A |
-| 2 | 15mm Link | F |
-| 2 | Small Hinge | M |
-| 2 | Mini-Switch | W |
+| 1 | [90mm Aluminium Profile](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#90mm-aluminium-profile) | * |
+| 2 | [30mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#30mm-block) | A |
+| 2 | [15mm Link](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#15mm-link) | F |
+| 2 | [Small Hinge](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#small-hinge) | M |
+| 2 | [Mini-Switch](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#small-hinge) | W |
 
 Assemble 2 15mm links (F) into the rear groove of the aluminium profile with the flat edge of the link outermost.
 
