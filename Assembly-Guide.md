@@ -15,7 +15,7 @@ You will need:
 | 2 | [30mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#30mm-block) | A |
 | 2 | [15mm Link](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#15mm-link) | F |
 | 2 | [Small Hinge](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#small-hinge) | M |
-| 2 | [Mini-Switch](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#small-hinge) | W |
+| 2 | [Mini-Switch](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#mini-switch) | W |
 
 Assemble 2 15mm links (F) into the rear groove of the aluminium profile with the flat edge of the link outermost.
 
@@ -38,10 +38,10 @@ Diagram: Lower front cross member (back):
 You will need:
 | **Quantity** | **Description** | **Ref.** |
 | --- | --- | --- |
-| 2 | 120mm Aluminium Profile | * |
-| 2 | 5mm Block | E |
-| 2 | 15mm Link | F |
-| 2 | 30mm Link | G |
+| 2 | [120mm Aluminium Profile](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#120mm-aluminium-profile) | * |
+| 2 | [5mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#5mm-block) | E |
+| 2 | [15mm Link](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#15mm-link) | F |
+| 2 | [30mm Link](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#30mm-link) | G |
 
 Assemble 1 15mm link (F) towards the rear of upper groove of each aluminium profile.
 
@@ -60,9 +60,9 @@ Diagram: Lower side members, left and right hand:
 You will need:
 | **Quantity** | **Description** | **Ref.** |
 | --- | --- | --- |
-| 2 | 90mm Aluminium Profile | * |
-| 2 | Small Hinge | M |
-| 2 | 15mm Block | B |
+| 2 | [90mm Aluminium Profile](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#90mm-aluminium-profile) | * |
+| 2 | [Small Hinge](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#small-hinge) | M |
+| 2 | [15mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#15mm-block) | B |
 
 Assemble 1 15mm block (B) into the bottom end of the rear groove of each aluminium profile, so that the groove in the end of the block is at right angles to the profile. This groove will hold the wheel axle.
 
@@ -81,10 +81,10 @@ Diagram: Front vertical legs, left and right hand:
 You will need:
 | **Quantity** | **Description** | **Ref.** |
 | --- | --- | --- |
-| 2 | 90mm Aluminium Profile | * |
-| 3 | 5mm Block | E |
-| 2 | 15mm Block | B |
-| 1 | 30mm Block | A |
+| 2 | [90mm Aluminium Profile](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#90mm-aluminium-profile) | * |
+| 3 | [5mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#5mm-block) | E |
+| 2 | [15mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#15mm-block) | B |
+| 1 | [30mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#30mm-block) | A |
 
 Assemble 1 5mm block (E) into the bottom end of the front groove of each aluminium profile so that the groove on the block is at right angles to the section.
 
@@ -103,10 +103,10 @@ Diagram: Rear vertical legs, left and right hand:
 You will need:
 | **Quantity** | **Description** | **Ref.** |
 | --- | --- | --- |
-| 2 | 90mm Aluminium Profile | * |
-| 2 | 15x90mm Single Row Plate | J |
-| 2 | 30mm Block | A |
-| 2 | 30mm Link | G |
+| 2 | [90mm Aluminium Profile](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#90mm-aluminium-profile) | * |
+| 2 | [15x90mm Single Row Plate](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#15x90mm-single-row-plate) | J |
+| 2 | [30mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#30mm-block) | A |
+| 2 | [30mm Link](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#30mm-link) | G |
 
 Assemble 1 15x90mm single row plate (J) into top groove of each aluminium profile. Assemble 1 30mm link (G) into front of lower groove of each section.
 
@@ -121,8 +121,8 @@ Diagram: Upper side members, left and right hand:
 You will need:
 | **Quantity** | **Description** | **Ref.** |
 | --- | --- | --- |
-| 2 | 90mm Aluminium Profile | * |
-| 2 | 15x90mm Single Row Plate  | J |
+| 2 | [90mm Aluminium Profile](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#90mm-aluminium-profile) | * |
+| 2 | [15x90mm Single Row Plate](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#30x90mm-single-row-plate) | J |
 
 Assemble 1 15x90mm single row plate (J) into top groove of each aluminium profile.
 
@@ -135,7 +135,7 @@ Diagram: Upper front and rear cross members:
 You will need:
 | **Quantity** | **Description** | **Ref.** |
 | --- | --- | --- |
-| 1 | 90mm Aluminium Profile | * |
+| 1 | [90mm Aluminium Profile](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#90mm-aluminium-profile) | * |
 
 NOTE: This member holds the pen assembly when fitted.
 
@@ -148,12 +148,12 @@ Diagram: Rear lower member:
 You will need:
 | **Quantity** | **Description** | **Ref.** |
 | --- | --- | --- |
-| 1 | 30mm Block | A |
-| 2 | 15mm Link | F |
-| 2 | V15 Block | E |
-| 1 | 15x90mm Single Row Plate | J |
-| 1 | Ball Caster holder | U |
-| 2 | 10mm Clip | P |
+| 1 | [30mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#30mm-block) | A |
+| 2 | [15mm Link](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#15mm-link) | F |
+| 2 | [V15 Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#v15-block) | E |
+| 1 | [15x90mm Single Row Plate](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#15x90mm-single-row-plate) | J |
+| 1 | [Ball Caster holder](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#ball-caster-holder) | U |
+| 2 | [10mm Clip](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#10mm-clip) | P |
 | 2 | M4x35mm Screws | * |
 | 2 | M4 Nuts | * |
 | 2 | M4 Washers | * |
@@ -172,15 +172,15 @@ You will need:
 | **Quantity** | **Description** | **Ref.** |
 | --- | --- | --- |
 | 1 | 80mm Steel axle | N |
-| 2 | 10mm Clip | P |
-| 2 | Gear Wheel | T |
-| 4 | Hub (top) | Q |
-| 4 | Hub (bottom) | Q |
-| 4 | Locking washer | L |
+| 2 | [10mm Clip](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#10mm-clip) | P |
+| 2 | [Gear Wheel](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#gear-wheel) | T |
+| 4 | [Hub (top)](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#top) | Q |
+| 4 | [Hub (bottom)](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#bottom) | Q |
+| 4 | [Locking washer](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#locking-washer) | L |
 | 6 | M4 Washers | * |
-| 6 | V-Axle | K |
-| 12 | Grey axle | * |
-| 2 | Large pulley wheel | R |
+| 6 | [V-Axle](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#v-axle) | K |
+| 12 | [Grey axle](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#grey-axle) | * |
+| 2 | [Large pulley wheel](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#large-pulley-wheel) | R |
 | 2 | O-Ring | * |
 
 Assemble the grey axles into the radial slots in the large pulley wheels (R), pushing firmly home. Fit the O-rings as tyres on to the wheels, making sure the rings do not become twisted (you will need to stretch the O-Rings over the edge of the tyres and make sure they are correctly in the groove around the wheel).
@@ -253,14 +253,14 @@ The wheel track width (centre to centre) should be approximately 164mm. If it is
 You will need:
 | **Quantity** | **Description** | **Ref.** |
 | --- | --- | --- |
-| 2 | Cog wheel | S |
-| 4 | Drive chain | V |
+| 2 | [Cog wheel](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#cog-wheel) | S |
+| 4 | [Drive chain](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#drive-chain) | V |
 | 4 | M4x25mm screw | * |
 | 4 | M4 Nut | * |
 | 8 | M4 Washers | * |
-| 2 | 30x90mm Single row plate | H |
-| 2 | 7.5mm Block | D |
-| 4 | 5mm Block | E |
+| 2 | [30x90mm Single row plate](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#30x90mm-single-row-plate) | H |
+| 2 | [7.5mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#75mm-block) | D |
+| 4 | [5mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#5mm-block) | E |
 
 ### Step 1 - Motors and Chains
 
