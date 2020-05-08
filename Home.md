@@ -22,7 +22,7 @@ The Beeb-Bot hardware is created using OpenSCAD; an open-source CAD tool that us
 
 The following documentation is available from the wiki:
 
-* Parts List - The available parts including pictures and descriptions
-* Bill of Materials - The required parts (both printed and non-printed) and quantities
-* Assembly guide - A guide to constructing the Beeb-Bot
-* Printing guide - A guide to 3D printing Beeb-Bot using FFF 3D printers
+* [Parts List](Parts-List) - The available parts including pictures and descriptions
+* [Bill of Materials](Bill-of-Materials) - The required parts (both printed and non-printed) and quantities
+* [Assembly guide](Assembly-Guide) - A guide to constructing the Beeb-Bot
+* [Printing guide](Printing-Guide) - A guide to 3D printing Beeb-Bot using FFF 3D printers
