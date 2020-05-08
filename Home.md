@@ -10,6 +10,8 @@ The Beeb-Bot project has two purposes; either the 3D printed parts can be used t
 
 Beeb-Bot is printed as a kit which must be assembled in order to build the complete robot (an educational task in itself) and full build instructions are provided in this wiki.
 
+<img src="assets/images/home/complete_render.png" width="800">
+
 ## Status
 
 The Beeb-Bot project is currently beta.  Both the design and the documentation is not yet complete and parts may be wrong and simply not work.
