@@ -24,11 +24,11 @@ Assemble building block (A) into the centre of the upper groove The groove acros
 
 Assemble the two Mini-switches (N) length-ways into the lower groove, with the actuators facing forwards
 
-Chassis: Lower front cross member (front):
+Diagram: Lower front cross member (front):
 
 <img src="assets/images/assembly-guide/1_Lower_front_cross_member_front.png" width="800">
 
-Chassis: Lower front cross member (back):
+Diagram: Lower front cross member (back):
 
 <img src="assets/images/assembly-guide/1_Lower_front_cross_member_back.png" width="800">
 
@@ -50,7 +50,9 @@ Assemble 1 building block (E) int o the front of inner groove of the aluminium s
 
 See the diagram to check if this is done correctly.
 
-Diag. 2 Chassis: Lower side members, left and right hand.
+Diagram: Lower side members, left and right hand:
+
+<img src="assets/images/assembly-guide/2_Lower_side_members.png" width="800">
 
 ### Sub-Assembly 3 - Chassis: front vertical legs Right and Left hand
 
@@ -68,7 +70,9 @@ Assemble 1 hinge (M) into the bottom end ol the front groove of the aluminium se
 
 Check the assembly with the diagram.
 
-Diag. 3. Chassis: Front vertical legs, left and right hand
+Diagram: Front vertical legs, left and right hand:
+
+<img src="assets/images/assembly-guide/3_Front_vertical_legs.png" width="800">
 
 ### Sub-Assembly 4 - Chassis: rear vertical legs Right and Left Hand
 
@@ -88,7 +92,9 @@ Assemble the building block (A) into the bottom end of the inner groove of the l
 
 Assemble the remaining building block (E) int o the bottom end of the inner groove of the right vertical leg, making the groove in the block parallel with the aluminium section.
 
-Diag. 4. Chassis: Rear vertical legs, left and right hand.
+Diagram: Rear vertical legs, left and right hand:
+
+<img src="assets/images/assembly-guide/4_rear_vertical_legs.png" width="800">
 
 ### Sub-Assembly 5 - Chassis: upper side members Right and Left Hand
 
@@ -104,7 +110,9 @@ Assemble 1 building plate (J) into top groove of each section. Assemble 1 key (G
 
 Assemble building block (A) to key (G) at one end of the aluminium section with the groove in the end of the block aligned across the width of the plate and facing away from the end. (See diagram).
 
-Diag. 5.Chassis: Upper side member, left and right hand.
+Diagram: Upper side members, left and right hand:
+
+<img src="assets/images/assembly-guide/5_upper_side_members.png" width="800">
 
 ### Sub-Assembly 6 - Chassis: upper front and rear cross members
 
@@ -116,6 +124,10 @@ You will need:
 
 Assemble 1 building plate (J) into top groove of each section.
 
+Diagram: Upper front and rear cross members:
+
+<img src="assets/images/assembly-guide/6_upper_front_and_rear_cross_members.png" width="800">
+
 ### Sub-Assembly 8 - Chassis: rear lower member
 
 You will need:
@@ -124,6 +136,10 @@ You will need:
 | 1 | 90mm Aluminium section | * |
 
 NOTE: This member holds the pen assembly when fitted.
+
+Diagram: Rear lower member:
+
+<img src="assets/images/assembly-guide/7_rear_lower_member.png" width="800">
 
 ### Sub-Assembly 8 - Rear Castor Support
 
@@ -144,7 +160,9 @@ Assemble building block (A) to building plate (J). with the block at one end of 
 
 The other parts In this sub-assembly will be added to the main frame assembly later.
 
-Diag. 6. Rear Castor Support - Pre Assembly .
+Diagram: Rear Castor Support (pre-assembly):
+
+<img src="assets/images/assembly-guide/8_rear_caster_support.png" width="800">
 
 ### Sub-Assembly 9 - Driving Wheels Assembly
 
@@ -172,6 +190,10 @@ Fit two spacers (locking washers) (L) to each axle, and then the 30 tooth sprock
 
 The remaining clips (P) and washers will be assembled later.
 
+Diagram: Driving wheels assembly:
+
+<img src="assets/images/assembly-guide/9_driving_wheels_assembly.png" width="800">
+
 #### Assembly of Chassis Frame
 
 i) Slide the lower front cross member (sub-assembly 1) into the side grooves of the front vertical legs (sub-assembly 3) from the top.  Do not push it to the bottom yet. Make sure that all  four  hinges  are facing the front and the blocks on the vertical legs (sub-assembly 3) are facing inwards as in diagram  3.  Note that  the  Mini-switches should not be attached to the vertical legs at this stage.
@@ -192,6 +214,10 @@ vii) Fit the rear lower member  (sub-assembly  7, ) between  the  left and right
 viii) Slide the building block (A) on the left rear vertical leg, upwards a couple ol centimetres. Slide the free end of  building plate (J) from sub assembly 8 into the rear groove of the building block.  This can be done by bending the building plate (J) slightly backwards.
 
 Slide the building blocks (A) and building plate (J} down again. engaging the end of the right hand block in the red building block (E) which should be at the bottom of the right rear vertical leg. See diagram 7 for the correct assembly of the ball castor.
+
+Diagram: Ball caster assembly:
+
+<img src="assets/images/assembly-guide/10_ball_caster_assembly.png" width="800">
 
 Assemble the corner blocks (C) into the rear inside grooves of the left and right lower side members, and lock to the building blocks above them using the links (F).
 
@@ -227,6 +253,10 @@ Snap the chain links M together to make 2 chains of 40 links. Make sure the chai
 
 Fit the pinions to the motor spindles with the knurled knob to the outside. Tighten the knob when the pinion is level with the wheel sprocket.
 
+Diagram: Motor mounts:
+
+<img src="assets/images/assembly-guide/12_motors_and_gears.png" width="800">
+
 Fit the chains round both sprocket and pinion and join the ends of the chains together. with the open side of the chain links lacing outwards. The drive chains should not be tight but there should be no visible slack.
 
 ii) Bumpers (Building plates (H) )
@@ -238,9 +268,29 @@ Fit the building blocks (D) on to one of the pegs between the hinges on each bum
 
 Assembly of the bumpers is complete when the building plates (H) are level with each other. with a slight gap in the centre so that each bumper can operate independently.
 
+Diagram: Bumpers (top):
+
+<img src="assets/images/assembly-guide/11_front_bumper_assembly_top.png" width="800">
+
+Diagram: Bumpers (bottom):
+
+<img src="assets/images/assembly-guide/11_front_bumper_assembly_bottom.png" width="800">
+
 iii) Miscellaneous
 Fit the building blocks (E) to the tops of the vertical legs so that they slide forwards and backwards. Use of these blocks is referred to in the Buggy Operating Instructions.
 
 Fit the Mini-switch lead to the Buggy, by inserting the small, single­ pin plugs into the holes on the underside of the Mini-switches. The pins with the red leads go in the centre holes, the others going in the holes towards the front of the Buggy, grey to the left and yellow to the right. Pass the lead behind the tower front member and out through the front of the Buggy. (See diag. on page 14)
 
 The Buggy is now complete mechanically.
+
+Diagram: Completed buggy (Front):
+
+<img src="assets/images/assembly-guide/complete_front.png" width="800">
+
+Diagram: Completed buggy (Back):
+
+<img src="assets/images/assembly-guide/complete_back.png" width="800">
+
+Diagram: Completed buggy (Side):
+
+<img src="assets/images/assembly-guide/complete_side.png" width="800">
