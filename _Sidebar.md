@@ -12,4 +12,4 @@
 - [Donations](Donations)
 
 ## Licensing
-- Licensing(Licensing)
+- [Licensing](Licensing)
