@@ -10,3 +10,6 @@
 - [Submitting a bug report](Submitting-a-bug-report)
 - [Beeb-Bot on the web](Beeb-Bot-on-the-web)
 - [Donations](Donations)
+
+## Licensing
+- Licensing(Licensing)
