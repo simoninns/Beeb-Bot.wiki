@@ -303,15 +303,31 @@ TBA
 
 The original BBC Buggy motors are Philips ID35 35014 and have the following specifications:
 
-- Power consumption: 5.3W
+- Voltage: 12V
 - Maximum working torque: 57nMn (5.7Ncm)
 - Holding torque: 85nMn (8.7Ncm)
 - Maximum pull-in rate: 130 steps/sec
-- Current per phase: 240mA
-- Step angle: 7 degrees 30 seconds
+- Current per phase: 240mA (0.96A total)
+- Step angle: 7°3'
 - Steps per revolution: 48
 - Weight 300g
+- Connection: Solder terminals
 
 Physical dimensions diagram:
 
 <img src="assets/images/external/philips_stepper_motor.png" width="800">
+
+## NEMA 17 replacement motors
+
+The modern stepper motors for use with Beeb-Bot are NEMA 17 with the following specifications:
+
+- Voltage: 12V
+- Maximum working torque: 
+- Holding torque: 40Ncm
+- Current per phase: 1A
+- Step angle: 1.8°
+- Steps per revolution: 200
+- Weight 285g
+- Connection: JST 6P
+
+Size: 4.3x4.3x6cm
