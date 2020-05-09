@@ -4,15 +4,19 @@
 
 ## 120mm Aluminium Profile
 
-A plastic profile based on the original 120mm aluminium profile which is 15x15x120mm in size:
+A plastic profile based on the original 120mm aluminium profile which is 15x15x120mm in size.  Note that the black end-caps are printed separately and inserted into the ends of the profile (see end-cap part below):
 
 <img src="assets/images/parts-list/alu_profile_120mm.png" width="800">
 
 ## 90mm Aluminium Profile
 
-A plastic profile based on the original 120mm aluminium profile which is 15x15x90mm in size:
+A plastic profile based on the original 120mm aluminium profile which is 15x15x90mm in size.  Note that the black end-caps are printed separately and inserted into the ends of the profile (see end-cap part below):
 
 <img src="assets/images/parts-list/alu_profile_90mm.png" width="800">
+
+## Aluminium Profile End-Cap
+
+<img src="assets/images/parts-list/alu_profile_endcap.png" width="800">
 
 # Blocks
 
@@ -84,7 +88,7 @@ Hinge
 
 ## Hinged block
 
-Hinged block (15x15x45mm)
+Hinged block (15x15x45mm).  Note: The hinged block has several sub-parts that must be assembled before use in the model.
 
 <img src="assets/images/parts-list/hinge_block.png" width="800">
 
@@ -190,7 +194,7 @@ Note that the ball caster is printed as 3 separate parts and requires assembly b
 
 # Drive chain
 
-Chain links with 9mm outside width and 5mm inside width
+The drive chain is printed 'in place' with 20 links per instance (therefore 2 instances are needed for each chain of 40 links).
 
 <img src="assets/images/parts-list/drive_chain.png" width="800">
 
