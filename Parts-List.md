@@ -186,6 +186,8 @@ Note that the ball caster is printed as 3 separate parts and requires assembly b
 
 ## Ball Caster top
 
+<img src="assets/images/parts-list/ball_caster_top.png" width="800">
+
 # Drive chain
 
 Chain links with 9mm outside width and 5mm inside width
