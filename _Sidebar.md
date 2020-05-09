@@ -2,10 +2,9 @@
 
 ## Documentation
 - [Parts List](Parts-List)
-- [Bill of Materials](Bill-of-Materials)
+- [Printing Guide](Printing-Guide)
 - [Parts Assembly Guide](Parts-Assembly-Guide)
 - [Robot Assembly Guide](Robot-Assembly-Guide)
-- [Printing Guide](Printing-Guide)
 
 ## Support
 - [Submitting a bug report](Submitting-a-bug-report)
