@@ -158,27 +158,33 @@ Clip 10
 
 Mini-Switch maximum 1 Amp (30x15x7.5mm)
 
+Note that the mini-switch is printed as 3 separate parts and requires assembly before use in the model.
+
 ## Base
 
-TBA
+<img src="assets/images/parts-list/mini_switch_base.png" width="800">
 
 ## Top
 
-TBA
+<img src="assets/images/parts-list/mini_switch_top.png" width="800">
 
 ## Plunger
 
-TBA
+<img src="assets/images/parts-list/mini_switch_plunger.png" width="800">
 
 # Ball Caster
+
+Note that the ball caster is printed as 3 separate parts and requires assembly before use in the model.
 
 ## Ball Caster holder
 
 <img src="assets/images/parts-list/ball_caster_holder.png" width="800">
 
-## Ball Caster
+## Ball Caster base
 
 <img src="assets/images/parts-list/ball_caster_base.png" width="800">
+
+## Ball Caster top
 
 # Drive chain
 

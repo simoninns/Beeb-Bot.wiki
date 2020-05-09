@@ -41,3 +41,5 @@ Incomplete...
 | M4 Nuts | 6 |
 | M4 Washers | 16 |
 | O-Rings xmm | 2 |
+| Compression springs | 2 |
+| 20mm steel ball | 1 |
