@@ -1,12 +1,14 @@
-# Assembly
+# Contents
 
-This is very draft right now!
+- [Chassis sub-assemblies](#chassis-sub-assemblies)
+- [Chassis assembly](#chassis-assembly)
+- [Motors, Bumpers and Miscellaneous Assembly](#motors-bumpers-and-miscellaneous-assembly)
 
-## Chassis sub-assemblies
+# Chassis sub-assemblies
 
 When 15mm links (F) or 30mm links (G) are assembled to an aluminium profile, always fit with the flat side outwards and the round side in the groove.
 
-### Sub-Assembly 1 - Chassis: lower front cross member
+## Sub-Assembly 1 - Chassis: lower front cross member
 
 You will need:
 | **Quantity** | **Description** | **Ref.** |
@@ -33,7 +35,7 @@ Diagram: Lower front cross member (back):
 
 <img src="assets/images/assembly-guide/1_Lower_front_cross_member_back.png" width="800">
 
-### Sub-Assembly 2 - Chassis: lower side members right and left hand
+## Sub-Assembly 2 - Chassis: lower side members right and left hand
 
 You will need:
 | **Quantity** | **Description** | **Ref.** |
@@ -55,7 +57,7 @@ Diagram: Lower side members, left and right hand:
 
 <img src="assets/images/assembly-guide/2_Lower_side_members.png" width="800">
 
-### Sub-Assembly 3 - Chassis: front vertical legs Right and Left hand
+## Sub-Assembly 3 - Chassis: front vertical legs Right and Left hand
 
 You will need:
 | **Quantity** | **Description** | **Ref.** |
@@ -76,7 +78,7 @@ Diagram: Front vertical legs, left and right hand:
 
 <img src="assets/images/assembly-guide/3_Front_vertical_legs.png" width="800">
 
-### Sub-Assembly 4 - Chassis: rear vertical legs Right and Left Hand
+## Sub-Assembly 4 - Chassis: rear vertical legs Right and Left Hand
 
 You will need:
 | **Quantity** | **Description** | **Ref.** |
@@ -98,7 +100,7 @@ Diagram: Rear vertical legs, left and right hand:
 
 <img src="assets/images/assembly-guide/4_rear_vertical_legs.png" width="800">
 
-### Sub-Assembly 5 - Chassis: upper side members Right and Left Hand
+## Sub-Assembly 5 - Chassis: upper side members Right and Left Hand
 
 You will need:
 | **Quantity** | **Description** | **Ref.** |
@@ -116,7 +118,7 @@ Diagram: Upper side members, left and right hand:
 
 <img src="assets/images/assembly-guide/5_upper_side_members.png" width="800">
 
-### Sub-Assembly 6 - Chassis: upper front and rear cross members
+## Sub-Assembly 6 - Chassis: upper front and rear cross members
 
 You will need:
 | **Quantity** | **Description** | **Ref.** |
@@ -130,7 +132,7 @@ Diagram: Upper front and rear cross members:
 
 <img src="assets/images/assembly-guide/6_upper_front_and_rear_cross_members.png" width="800">
 
-### Sub-Assembly 8 - Chassis: rear lower member
+## Sub-Assembly 8 - Chassis: rear lower member
 
 You will need:
 | **Quantity** | **Description** | **Ref.** |
@@ -143,7 +145,7 @@ Diagram: Rear lower member:
 
 <img src="assets/images/assembly-guide/7_rear_lower_member.png" width="800">
 
-### Sub-Assembly 8 - Rear Castor Support
+## Sub-Assembly 8 - Rear Castor Support
 
 You will need:
 | **Quantity** | **Description** | **Ref.** |
@@ -166,7 +168,7 @@ Diagram: Rear Castor Support (pre-assembly):
 
 <img src="assets/images/assembly-guide/8_rear_caster_support.png" width="800">
 
-### Sub-Assembly 9 - Driving Wheels Assembly
+## Sub-Assembly 9 - Driving Wheels Assembly
 
 You will need:
 | **Quantity** | **Description** | **Ref.** |
@@ -197,39 +199,39 @@ Diagram: Driving wheels assembly:
 
 <img src="assets/images/assembly-guide/9_driving_wheels_assembly.png" width="800">
 
-## Chassis assembly
+# Chassis assembly
 
-### Step 1
+## Step 1
 
 Slide the lower front cross member (sub-assembly 1) into the side grooves of the front vertical legs (sub-assembly 3) from the top.  Do not push it to the bottom yet. Make sure that all four hinges are facing the front and the blocks on the vertical legs (sub-assembly 3) are facing inwards. Note that the mini-switches should not be attached to the vertical legs at this stage.
 
-### Step 2
+## Step 2
 
 Slide the bottom ends of the front vertical legs (sub-assembly 3) into the front of the upper groove on the lower side members (sub-assembly 2). then push the lower front cross member (sub-assembly 1) down to the bottom or the vertical legs, engaging the ends of the mini-switches in the red building blocks (E). If the building blocks (B) on the vertical legs foul the downward movement, they can be moved slightly towards the rear.
 
 Make sure that the vertical legs are flush with the ends of the black inserts in the lower side members. All four lower corners of the Buggy frame should be checked in this way as they are built.
 
-### Step 3
+## Step 3
 
 Slide the links (F) on the lower front cross member into the blocks attached to the vertical legs. Slide the links (G) on the lower side members into the blocks attached to the vertical legs. The corners should now be firmly locked.
 
-### Step 4
+## Step 4
 
 Assemble the lower end of the rear vertical legs (sub-assembly 4) into the upper grooves of the lower side members, so that the building blocks (B) rest on the lower side members. Slide the red links (F) into the building blocks (B) to lock the corners.
 
-### Step 5
+## Step 5
 
 Fit the upper side members (sub-assembly 5) between the front and rear vertical legs, with building  blocks (A) also slid into the front legs. The red building plates (J) should be uppermost and should be positioned slightly lower than the ends of the vertical legs.
 
-### Step 6
+## Step 6
 
 Fit the upper front and rear cross members (sub-assembly 6) between the left and right vertical legs, so that the red building plates (J) are uppermost and slightly lower than the ends of the vertical legs.
 
-### Step 7
+## Step 7
 
 Fit the rear lower member  (sub-assembly 7) between the left and right lower side members. Slide it forward a few centimetres.
 
-### Step 8
+## Step 8
 
 Slide the building block (A) on the left rear vertical leg upwards a couple of centimetres. Slide the free end of building plate (J) from sub assembly 8 into the rear groove of the building block. This can be done by bending the building plate (J) slightly backwards.
 
@@ -245,13 +247,13 @@ Insert the two M4x35mm bolts upwards through the outside holes of the caster hol
 
 Insert the bolts through the grooves in the ends of the building blocks at the rear of the Buggy and fix  in position using M4 washers and nuts. The nuts should be firm, but do not over-tighten or damage may result to the clips.
 
-### Step 9
+## Step 9
 
 Fit 2 washers on each axle (sub assembly 9) and insert the wheel sub assemblies into the axle holes which are located at the junction of the front vertical legs and the lower side members. Fit one more washer on each axle and fix in position using the remaining clips (P) from sub assembly 9. This completes the main chassis assembly.
 
 The wheel track width (centre to centre) should be approximately 164mm. If it is very different from this figure, you have probably assembled the Buggy incorrectly. Finer adjustments can be made when the Buggy is tested.
 
-## Motors, Bumpers and Miscellaneous Assembly
+# Motors, Bumpers and Miscellaneous Assembly
 
 You will need:
 | **Quantity** | **Description** | **Ref.** |
@@ -265,7 +267,7 @@ You will need:
 | 2 | [7.5mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#75mm-block) | D |
 | 4 | [5mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#5mm-block) | E |
 
-### Step 1 - Motors and Chains
+## Step 1 - Motors and Chains
 
 Loosely assemble a screw and nut with two washers in the hole in the building block (B) at the junction of the rear vertical legs and the lower side members, one on each side of the Buggy. Make sure that one washer is on each side of the building block.
 
@@ -281,7 +283,7 @@ Diagram: Motor mounts:
 
 Fit the chains round both gear wheels and cogs and join the ends of the chains together with the open side of the chain links facing outwards. The drive chains should not be tight but there should be no visible slack.
 
-### Step 2 - Bumpers (Building plates (H))
+## Step 2 - Bumpers (Building plates (H))
 
 Assembling the bumpers can be a tittle tricky. Put the Buggy upside down with lhe ball caster towards you and the wheels away from you. Fit the right bumper first (on the left as you look at it). The pegs on the building plate go towards the top of the Buggy (now underneath). Fit the inside hinge to the end peg of  the building plate, best done by bending the building plate slightly backwards. Fit the outside hinge to the third peg from the other end of the building plate.
 
@@ -299,7 +301,7 @@ Diagram: Bumpers (bottom):
 
 <img src="assets/images/assembly-guide/11_front_bumper_assembly_bottom.png" width="800">
 
-### Step 3 - Miscellaneous
+## Step 3 - Miscellaneous
 
 Fit the building blocks (E) to the tops of the vertical legs so that they slide forwards and backwards. These blocks are used to secure the control PCB in place (by sliding them slightly over the PCB edges).
 

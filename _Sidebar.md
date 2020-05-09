@@ -3,7 +3,8 @@
 ## Documentation
 - [Parts List](Parts-List)
 - [Bill of Materials](Bill-of-Materials)
-- [Assembly Guide](Assembly-Guide)
+- [Parts Assembly Guide](Parts-Assembly-Guide)
+- [Robot Assembly Guide](Robot-Assembly-Guide)
 - [Printing Guide](Printing-Guide)
 
 ## Support
