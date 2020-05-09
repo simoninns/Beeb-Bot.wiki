@@ -64,7 +64,7 @@ You will need:
 | --- | --- | --- |
 | 2 | [90mm Aluminium Profile](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#90mm-aluminium-profile) | * |
 | 2 | [Small Hinge](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#small-hinge) | M |
-| 2 | [15mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#15mm-block) | B |
+| 4 | [15mm Block](https://github.com/simoninns/Beeb-Bot/wiki/Parts-List#15mm-block) | B |
 
 Assemble 1 15mm block (B) into the bottom end of the rear groove of each aluminium profile, so that the groove in the end of the block is at right angles to the profile. This groove will hold the wheel axle.
 

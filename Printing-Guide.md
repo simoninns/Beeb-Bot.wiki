@@ -25,6 +25,7 @@ Print (required plus 1 spare)
 - .30mm (Draft)
 - 25% infill (rect.)
 - No Support
+- Brim on
 
 Base of profile on print plate
 
