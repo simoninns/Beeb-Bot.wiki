@@ -296,3 +296,22 @@ TBA
 | O-Rings xmm | 2 |
 | Compression springs | 2 |
 | 20mm steel ball | 1 |
+
+# Stepper Motor specifications
+
+## Original BBC Buggy motors
+
+The original BBC Buggy motors are Philips ID35 35014 and have the following specifications:
+
+- Power consumption: 5.3W
+- Maximum working torque: 57nMn (5.7Ncm)
+- Holding torque: 85nMn (8.7Ncm)
+- Maximum pull-in rate: 130 steps/sec
+- Current per phase: 240mA
+- Step angle: 7 degrees 30 seconds
+- Steps per revolution: 48
+- Weight 300g
+
+Physical dimensions diagram:
+
+<img src="assets/images/external/philips_stepper_motor.png" width="800">
