@@ -6,7 +6,9 @@
 
 Required quantity: 2
 
-A plastic profile based on the original 120mm aluminium profile which is 15x15x120mm in size.  Note that the black end-caps are printed separately and inserted into the ends of the profile (see end-cap part below):
+A plastic profile based on the original 120mm aluminium profile which is 15x15x120mm in size.  Note that the black end-caps are printed separately and inserted into the ends of the profile (see end-cap part below).
+
+It is recommended to print 3 of these parts to provide a spare.
 
 <img src="assets/images/parts-list/alu_profile_120mm.png" width="800">
 
@@ -14,13 +16,17 @@ A plastic profile based on the original 120mm aluminium profile which is 15x15x1
 
 Required quantity: 10
 
-A plastic profile based on the original 120mm aluminium profile which is 15x15x90mm in size.  Note that the black end-caps are printed separately and inserted into the ends of the profile (see end-cap part below):
+A plastic profile based on the original 120mm aluminium profile which is 15x15x90mm in size.  Note that the black end-caps are printed separately and inserted into the ends of the profile (see end-cap part below).
+
+It is recommended to print 11 of these parts to provide a spare.
 
 <img src="assets/images/parts-list/alu_profile_90mm.png" width="800">
 
 ### Aluminium Profile End-Cap
 
 Required quantity: 24
+
+It is recommended to print 28 of these parts to provide spares.  A part model is provide with 28 end-caps arranged in a tight grid.
 
 <img src="assets/images/parts-list/alu_profile_endcap.png" width="800">
 
@@ -46,6 +52,8 @@ Building block 7.5 (15x15x7.5mm)
 
 Required quantity: 7
 
+It is recommended to print 8 of these parts to provide a spare.
+
 Building block 15 (15x15x15mm)
 
 <img src="assets/images/parts-list/block_15mm.png" width="800">
@@ -53,6 +61,8 @@ Building block 15 (15x15x15mm)
 ### 30mm Block
 
 Required quantity: 5
+
+It is recommended to print 6 of these parts to provide a spare.
 
 Building block 30 (15x15x30mm)
 
@@ -150,7 +160,9 @@ Large pulley wheel, 60mm in diameter and 5.5mm high
 
 ### Grey axle
 
-Required quantity: 12
+Required quantity: 1
+
+12 Grey axles are required and the printed part provides all 12 in a single print plus 1 spare.
 
 Grey axle 4 (4x15mm)
 
@@ -192,7 +204,9 @@ Locking washer
 
 ### V-Axle
 
-Required quantity: 6
+Required quantity: 1
+
+6 V-axles are required and the printed part provides all 6 in a single print.
 
 V-Axle (4x17mm)
 
