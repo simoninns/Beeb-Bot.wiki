@@ -205,31 +205,45 @@ Diagram: Driving wheels assembly:
 
 Slide the lower front cross member (sub-assembly 1) into the side grooves of the front vertical legs (sub-assembly 3) from the top.  Do not push it to the bottom yet. Make sure that all four hinges are facing the front and the blocks on the vertical legs (sub-assembly 3) are facing inwards. Note that the mini-switches should not be attached to the vertical legs at this stage.
 
+<img src="assets/images/assembly-guide/assembly_step_1.png" width="800">
+
 ## Step 2
 
 Slide the bottom ends of the front vertical legs (sub-assembly 3) into the front of the upper groove on the lower side members (sub-assembly 2). then push the lower front cross member (sub-assembly 1) down to the bottom or the vertical legs, engaging the ends of the mini-switches in the red building blocks (E). If the building blocks (B) on the vertical legs foul the downward movement, they can be moved slightly towards the rear.
 
 Make sure that the vertical legs are flush with the ends of the black inserts in the lower side members. All four lower corners of the Buggy frame should be checked in this way as they are built.
 
+<img src="assets/images/assembly-guide/assembly_step_2.png" width="800">
+
 ## Step 3
 
 Slide the links (F) on the lower front cross member into the blocks attached to the vertical legs. Slide the links (G) on the lower side members into the blocks attached to the vertical legs. The corners should now be firmly locked.
+
+<img src="assets/images/assembly-guide/assembly_step_3.png" width="800">
 
 ## Step 4
 
 Assemble the lower end of the rear vertical legs (sub-assembly 4) into the upper grooves of the lower side members, so that the building blocks (B) rest on the lower side members. Slide the red links (F) into the building blocks (B) to lock the corners.
 
+<img src="assets/images/assembly-guide/assembly_step_4.png" width="800">
+
 ## Step 5
 
 Fit the upper side members (sub-assembly 5) between the front and rear vertical legs, with building  blocks (A) also slid into the front legs. The red building plates (J) should be uppermost and should be positioned slightly lower than the ends of the vertical legs.
+
+<img src="assets/images/assembly-guide/assembly_step_5.png" width="800">
 
 ## Step 6
 
 Fit the upper front and rear cross members (sub-assembly 6) between the left and right vertical legs, so that the red building plates (J) are uppermost and slightly lower than the ends of the vertical legs.
 
+<img src="assets/images/assembly-guide/assembly_step_6.png" width="800">
+
 ## Step 7
 
 Fit the rear lower member  (sub-assembly 7) between the left and right lower side members. Slide it forward a few centimetres.
+
+<img src="assets/images/assembly-guide/assembly_step_7.png" width="800">
 
 ## Step 8
 
@@ -247,11 +261,15 @@ Insert the two M4x35mm bolts upwards through the outside holes of the caster hol
 
 Insert the bolts through the grooves in the ends of the building blocks at the rear of the Buggy and fix  in position using M4 washers and nuts. The nuts should be firm, but do not over-tighten or damage may result to the clips.
 
+<img src="assets/images/assembly-guide/assembly_step_8.png" width="800">
+
 ## Step 9
 
 Fit 2 washers on each axle (sub assembly 9) and insert the wheel sub assemblies into the axle holes which are located at the junction of the front vertical legs and the lower side members. Fit one more washer on each axle and fix in position using the remaining clips (P) from sub assembly 9. This completes the main chassis assembly.
 
 The wheel track width (centre to centre) should be approximately 164mm. If it is very different from this figure, you have probably assembled the Buggy incorrectly. Finer adjustments can be made when the Buggy is tested.
+
+<img src="assets/images/assembly-guide/assembly_step_9.png" width="800">
 
 # Motors, Bumpers and Miscellaneous Assembly
 
