@@ -200,6 +200,15 @@ Link 15
 
 <img src="assets/images/parts-list/link_15mm.png" width="800">
 
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 100% infill
+- No support
+- Brim on
+
 ## 30mm Link
 
 Required quantity: 4
@@ -207,6 +216,15 @@ Required quantity: 4
 Link 30
 
 <img src="assets/images/parts-list/link_30mm.png" width="800">
+
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 100% infill
+- No support
+- Brim on
 
 # Hinges
 
@@ -360,44 +378,6 @@ Grey axle 4 (4x15mm)
 
 <img src="assets/images/parts-list/grey_axle.png" width="800">
 
-## Cog wheel
-
-### Top
-
-Required quantity: 2
-
-Cog wheel Z10 (top)
-
-<img src="assets/images/parts-list/cog_wheel_top.png" width="800">
-
-Filament: [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
-
-Print settings:
-
-- .20mm (Quality)
-- 25% infill (Gyroid)
-- No support
-
-Flat side of holder on print plate
-
-### Bottom
-
-Required quantity: 2
-
-Cog wheel Z10 (bottom)
-
-<img src="assets/images/parts-list/cog_wheel_bottom.png" width="800">
-
-Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
-
-Print settings:
-
-- .20mm (Quality)
-- 25% infill (Gyroid)
-- No support
-
-Flat side of holder on print plate
-
 ## Gear Wheel
 
 Required quantity: 2
@@ -424,6 +404,14 @@ Locking washer
 
 <img src="assets/images/parts-list/locking_washer.png" width="800">
 
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 100% infill
+- No support
+
 ## V-Axle
 
 Required quantity: 1
@@ -434,6 +422,16 @@ V-Axle (4x17mm)
 
 <img src="assets/images/parts-list/v_axle.png" width="800">
 
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 100% infill
+- Support on build plate only
+
+The V-Axles have one flat side and should be printed on the flat sides with the cut-outs at 90 degrees from the print plate.
+
 ## 10mm Clip
 
 Required quantity: 4
@@ -441,6 +439,14 @@ Required quantity: 4
 Clip 10
 
 <img src="assets/images/parts-list/clip_10mm.png" width="800">
+
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 100% infill
+- No support
 
 # Hubs
 
@@ -452,6 +458,14 @@ Flat hub 25 (top part)
 
 <img src="assets/images/parts-list/hub_top.png" width="800">
 
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 100% infill
+- No support
+
 ## Hub Bottom
 
 Required quantity: 4
@@ -459,6 +473,14 @@ Required quantity: 4
 Flat hub 25 (bottom part)
 
 <img src="assets/images/parts-list/hub_base.png" width="800">
+
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 100% infill
+- No support
 
 # Philips Stepper Motor
 
@@ -498,6 +520,44 @@ The modern stepper motors for use with Beeb-Bot are NEMA 17 with the following s
 - Connection: JST 6P
 
 Size: 42mm x 42mm x 40mm
+
+## Cog wheel
+
+### Top
+
+Required quantity: 2
+
+Cog wheel Z10 (top)
+
+<img src="assets/images/parts-list/cog_wheel_top.png" width="800">
+
+Filament: [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill (Gyroid)
+- No support
+
+Flat side of holder on print plate
+
+### Bottom
+
+Required quantity: 2
+
+Cog wheel Z10 (bottom)
+
+<img src="assets/images/parts-list/cog_wheel_bottom.png" width="800">
+
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill (Gyroid)
+- No support
+
+Flat side of holder on print plate
 
 ## Mount
 
