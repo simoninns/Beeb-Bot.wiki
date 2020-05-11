@@ -4,12 +4,14 @@ The full design has been printed and tested on the Prusa i3 MK3S 3D printer.  De
 
 ## 15mm Block and 30mm Block
 
-Print (required plus 1 spare):
+Quantities:
 
-- 6x 30mm Block
-- 8x 15mm Block
+- 5x 30mm Block
+- 7x 15mm Block
 
-[AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
 
 - .20mm (Speed)
 - 25% infill (rect.)
@@ -17,11 +19,13 @@ Print (required plus 1 spare):
 
 ## 5mm Block
 
-Print (required plus 1 spare):
+Quantities:
 
-- 10x 5mm Block
+- 9x 5mm Block
 
-[AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
 
 - .20mm (Quality)
 - 25% infill (Gyroid)
@@ -31,11 +35,13 @@ Note that the underside groove may bow a little due to bridging during printing 
 
 ## 7.5mm Block
 
-Print:
+Quantities:
 
 - 2x 7.5mm Block
 
-[AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
 
 - .20mm (Quality)
 - 25% infill (Gyroid)
@@ -45,11 +51,13 @@ This should be printed on its side so that the channels are at 90 degrees from t
 
 ## V15 Block
 
-Print:
+Quantities:
 
 - 2x V15 Block
 
-[AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
 
 - .20mm (Quality)
 - 25% infill (Gyroid)
@@ -59,12 +67,14 @@ Print:
 
 ## 90mm Aluminium Profile and 120mm Aluminium Profile
 
-Print (required plus 1 spare)
+Quantities:
 
-- 11x 90mm Aluminium Profile
-- 3x 120mm Aluminium Profile
+- 10x 90mm Aluminium Profile
+- 2x 120mm Aluminium Profile
 
-[AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
 
 - .30mm (Draft)
 - 25% infill (rect.)
@@ -77,12 +87,14 @@ Base of profile on print plate and print with 0.30mm resolution to speed up prin
 
 ## 30x90mm Single row plate and 15x90mm Single row plate
 
-Print (required plus 1 spare):
+Quantities:
 
-- 3x 30x90mm Single row plate
-- 6x 15x90mm Single row plate
+- 2x 30x90mm Single row plate
+- 5x 15x90mm Single row plate
 
-[AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
 
 - .20mm (Quality)
 - 100% infill
@@ -94,11 +106,13 @@ Flat side of plates on print plate (pins up)
 
 ## Ball Caster holder
 
-Print:
+Quantities:
 
 - 1x Ball Caster holder
 
-[AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
 
 - .20mm (Quality)
 - 25% infill (Gyroid)
@@ -108,44 +122,48 @@ Flat side of holder on print plate
 
 ## Ball Caster top and bottom
 
-Print:
+Quantities:
 
 - 1x Ball Caster top
 - 1x Ball Caster bottom
 
-Insert 20mm steel ball and superglue the base to the top (careful to align slots around edge)
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
 
-[AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+Print settings:
 
 - .20mm (Quality)
 - 25% infill (Gyroid)
 - Support on build plate only
 
-Need to carefully remove support material from 1mm slot on underside of the bottom piece.
+Need to carefully remove support material from 1mm slot on underside of the bottom piece to ensure a good fit.  See [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-ball-caster)
 
 # Hinges
 
 ## Block hinge
 
-Print:
+Quantities:
 
 - 1x Block hinge
 
-[AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
 
 - .20mm (Quality)
 - 25% infill (Gyroid)
 - Support on build plate only
 
-Note: Needs assembly guide
+See [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-block-hinge)
 
 ## Small hinge
 
-Print (required plus 1 spare):
+Quantities:
 
-- 5x Small hinge
+- 4x Small hinge
 
-[AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
 
 - .20mm (Quality)
 - 25% infill (Gyroid)
@@ -157,9 +175,13 @@ Print part on side with pin slot at top.  Needs some filing to reshape pin after
 
 ## Cog top
 
-- 2x Cog top (or NEMA 17 cog top)
+Quantities:
 
-[Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
+- 2x Cog top (or 2x NEMA 17 cog top)
+
+Filament: [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
+
+Print settings:
 
 - .20mm (Quality)
 - 25% infill (Gyroid)
@@ -169,9 +191,13 @@ Flat side of holder on print plate
 
 ## Cog Bottom
 
-- 2x Cog bottom (or NEMA 17 cog bottom)
+Quantities:
 
-[AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+- 2x Cog bottom (or 2x NEMA 17 cog bottom)
+
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
 
 - .20mm (Quality)
 - 25% infill (Gyroid)
@@ -181,13 +207,16 @@ Flat side of holder on print plate
 
 # Cover
 
+Quantities:
+
 - 1x Cover
 
-[Easyprint PETG Clear](https://www.3dprima.com/se/filament/easyprint-petg-1-75mm-1-kg-clear/a-23067/)
+Filament: [Easyprint PETG Clear](https://www.3dprima.com/se/filament/easyprint-petg-1-75mm-1-kg-clear/a-23067/)
+
+Print settings:
 
 - .20mm (Quality)
 - 15% infill
 - No support
 
 Print with top-side down on the print plate.  If clear filament is not available, print in red.
-- 
