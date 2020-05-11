@@ -507,12 +507,24 @@ Required quantity: 2
 
 # Miscellaneous parts
 
+## Need to expand description
 | **Description** | **Quantity** |
 | --- | --- |
 | M4x35mm Screws | 2 |
-| M4x25mm Screws | 4 |
+| M4x25mm Screws (Philips motor) | 4 |
+| M3x8mm Screws (NEMA 17) | 8 |
 | M4 Nuts | 6 |
 | M4 Washers | 16 |
-| O-Rings xmm | 2 |
 | Compression springs | 2 |
 | 20mm steel ball | 1 |
+
+## O-Rings
+
+The robot uses two O-Rings as tyres on the large pulley wheels.  Recommended specifications are as follows:
+
+Quantity: 2
+Material: Nitrile 70 shore
+AS 568 type number: AS568-226
+Inner dimension: 50.39mm
+Outer dimension: 57.46mm
+Section: 3.53mm
