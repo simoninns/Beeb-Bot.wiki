@@ -1,13 +1,102 @@
+This guide highlights the various parts required to build Beeb-Bot and the specifications for the parts.  Beeb-Bot is built from a combination of 3D parts (which form the bulk of the robot) as well as off-the-shelf parts such as motors, screws, etc.
+
 The full design has been printed and tested on the Prusa i3 MK3S 3D printer.  Depending on your print settings and filament the tolerance of the prints may vary.  It is a good idea to print some smaller parts to test the pin/channel fit before printing the whole design.  Print tolerance can be generally adjusted using settings such as the extrusion rate, print speed, etc.  You will need to set up your printer correctly using instructions for the type of printer used.
+
+# Aluminium Profiles
+
+## 120mm Aluminium Profile
+
+Required quantity: 2 (recommended to 1 additional spare)
+
+A plastic profile based on the original 120mm aluminium profile which is 15x15x120mm in size.  Note that the black end-caps are printed separately and inserted into the ends of the profile (see end-cap part below).
+
+<img src="assets/images/parts-list/alu_profile_120mm.png" width="800">
+
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
+
+- .30mm (Draft mode)
+- 25% infill (rect.)
+- No Support
+- Brim on
+
+Notes:
+
+Base of profile on print plate and print with 0.30mm resolution to speed up printing.
+
+## 90mm Aluminium Profile
+
+Required quantity: 10
+
+A plastic profile based on the original 120mm aluminium profile which is 15x15x90mm in size.  Note that the black end-caps are printed separately and inserted into the ends of the profile (see end-cap part below).
+
+It is recommended to print 11 of these parts to provide a spare.
+
+<img src="assets/images/parts-list/alu_profile_90mm.png" width="800">
+
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
+
+- .30mm (Draft mode)
+- 25% infill (rect.)
+- No Support
+- Brim on
+
+Notes:
+
+Base of profile on print plate and print with 0.30mm resolution to speed up printing.
+
+## Aluminium Profile End-Cap
+
+Required quantity: 24 (Recommanded to print 4 spares)
+
+<img src="assets/images/parts-list/alu_profile_endcap.png" width="800">
+
+Filament: [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
+
+Print settings:
+
+- .20mm (Quality)
+- 100% infill
+- Support on build plate only
+
+Notes:
+
+Parts should be printed with the large peg downwards (and the pin upwards) using supports to lift the flat part of the cap off the printer bed.
+
+A part model is provide with 28 end-caps arranged in a tight grid.
 
 # Blocks
 
-## 15mm Block and 30mm Block
+### 15mm Block
 
-Quantities:
+Required quantity: 7
 
-- 5x 30mm Block
-- 7x 15mm Block
+It is recommended to print 8 of these parts to provide a spare.
+
+Building block 15 (15x15x15mm)
+
+<img src="assets/images/parts-list/block_15mm.png" width="800">
+
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
+
+- .20mm (Speed)
+- 25% infill (rect.)
+- No support
+
+## 30mm Block
+
+Required quantity: 5
+
+It is recommended to print 6 of these parts to provide a spare.
+
+Building block 30 (15x15x30mm)
+
+<img src="assets/images/parts-list/block_30mm.png" width="800">
 
 Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
 
@@ -19,9 +108,11 @@ Print settings:
 
 ## 5mm Block
 
-Quantities:
+Required quantity: 9
 
-- 9x 5mm Block
+Building block 5 (15x15x5mm)
+
+<img src="assets/images/parts-list/block_5mm.png" width="800">
 
 Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
 
@@ -35,9 +126,11 @@ Note that the underside groove may bow a little due to bridging during printing 
 
 ## 7.5mm Block
 
-Quantities:
+Required quantity: 2
 
-- 2x 7.5mm Block
+Building block 7.5 (15x15x7.5mm)
+
+<img src="assets/images/parts-list/block_7p5mm.png" width="800">
 
 Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
 
@@ -51,9 +144,11 @@ This should be printed on its side so that the channels are at 90 degrees from t
 
 ## V15 Block
 
-Quantities:
+Required quantity: 2
 
-- 2x V15 Block
+Building block V15 corner (15x15x15mm)
+
+<img src="assets/images/parts-list/block_v15.png" width="800">
 
 Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
 
@@ -63,34 +158,15 @@ Print settings:
 - 25% infill (Gyroid)
 - Support on build plate only
 
-# Profiles
+# Building Plates
 
-## 90mm Aluminium Profile and 120mm Aluminium Profile
+## 30x90mm Single row plate
 
-Quantities:
+Required quantity: 2
 
-- 10x 90mm Aluminium Profile
-- 2x 120mm Aluminium Profile
+Building plate 30x90mm red with pins
 
-Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
-
-Print settings:
-
-- .30mm (Draft)
-- 25% infill (rect.)
-- No Support
-- Brim on
-
-Base of profile on print plate and print with 0.30mm resolution to speed up printing.
-
-# Plates
-
-## 30x90mm Single row plate and 15x90mm Single row plate
-
-Quantities:
-
-- 2x 30x90mm Single row plate
-- 5x 15x90mm Single row plate
+<img src="assets/images/parts-list/build_plate_30x90_single.png" width="800">
 
 Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
 
@@ -102,64 +178,51 @@ Print settings:
 
 Flat side of plates on print plate (pins up)
 
-# Ball Caster
+## 15x90mm Single row plate
 
-## Ball Caster holder
+Required quantity: 5
 
-Quantities:
+Building plate 15x90 red with pins
 
-- 1x Ball Caster holder
+<img src="assets/images/parts-list/build_plate_15x90_single.png" width="800">
 
-Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
 
 Print settings:
 
 - .20mm (Quality)
-- 25% infill (Gyroid)
+- 100% infill
 - No support
 
-Flat side of holder on print plate
+Flat side of plates on print plate (pins up)
 
-## Ball Caster top and bottom
+# Links
 
-Quantities:
+## 15mm Link
 
-- 1x Ball Caster top
-- 1x Ball Caster bottom
+Required quantity: 6
 
-Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+Link 15
 
-Print settings:
+<img src="assets/images/parts-list/link_15mm.png" width="800">
 
-- .20mm (Quality)
-- 25% infill (Gyroid)
-- Support on build plate only
+## 30mm Link
 
-Need to carefully remove support material from 1mm slot on underside of the bottom piece to ensure a good fit.  See [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-ball-caster)
+Required quantity: 4
+
+Link 30
+
+<img src="assets/images/parts-list/link_30mm.png" width="800">
 
 # Hinges
 
-## Block hinge
+## Small Hinge
 
-Quantities:
+Required quantity: 4
 
-- 1x Block hinge
+Hinge
 
-Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
-
-Print settings:
-
-- .20mm (Quality)
-- 25% infill (Gyroid)
-- Support on build plate only
-
-See [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-block-hinge)
-
-## Small hinge
-
-Quantities:
-
-- 4x Small hinge
+<img src="assets/images/parts-list/hinge_small.png" width="800">
 
 Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
 
@@ -171,13 +234,147 @@ Print settings:
 
 Print part on side with pin slot at top.  Needs some filing to reshape pin after removal of support material.
 
-# Motor cog
+## Hinged block
 
-## Cog top
+Required quantity: 1
 
-Quantities:
+Hinged block (15x15x45mm).  Note: The hinged block has several sub-parts that must be assembled before use in the model.
 
-- 2x Cog top (or 2x NEMA 17 cog top)
+<img src="assets/images/parts-list/hinge_block.png" width="800">
+
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill (Gyroid)
+- Support on build plate only
+
+See [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-block-hinge)
+
+# Ball Caster
+
+Note that the ball caster is printed as 3 separate parts and requires assembly before use in the model.
+
+## Ball Caster holder
+
+Required quantity: 1
+
+<img src="assets/images/parts-list/ball_caster_holder.png" width="800">
+
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill (Gyroid)
+- No support
+
+Flat side of holder on print plate
+
+## Ball Caster base
+
+Required quantity: 1
+
+<img src="assets/images/parts-list/ball_caster_base.png" width="800">
+
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill (Gyroid)
+- Support on build plate only
+
+Need to carefully remove support material from 1mm slot on underside of the base piece to ensure a good fit.  See [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-ball-caster)
+
+## Ball Caster top
+
+Required quantity: 1
+
+<img src="assets/images/parts-list/ball_caster_top.png" width="800">
+
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill (Gyroid)
+- Support on build plate only
+
+See [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-ball-caster)
+
+# Mini-Switch
+
+Required quantity: 2
+
+Mini-Switch maximum 1 Amp (30x15x7.5mm)
+
+Note that the mini-switch is printed as 3 separate parts and requires assembly before use in the model.
+
+## Base
+
+Required quantity: 2
+
+<img src="assets/images/parts-list/mini_switch_base.png" width="800">
+
+## Top
+
+Required quantity: 2
+
+<img src="assets/images/parts-list/mini_switch_top.png" width="800">
+
+# Drive chain
+
+Required quantity: 4 (80 links in total)
+
+<img src="assets/images/parts-list/drive_chain.png" width="800">
+
+The drive chain is printed 'in place' with 20 links per instance (therefore 2 instances are needed for each chain of 40 links).
+
+# Cover
+
+Required quantity: 1
+
+Filament: [Easyprint PETG Clear](https://www.3dprima.com/se/filament/easyprint-petg-1-75mm-1-kg-clear/a-23067/)
+
+Print settings:
+
+- .20mm (Quality)
+- 15% infill
+- No support
+
+Print with top-side down on the print plate.  If clear filament is not available, print in red.
+
+# Gears and wheels
+
+## Large pulley wheel
+
+Required quantity: 2
+
+Large pulley wheel, 60mm in diameter and 5.5mm high
+
+<img src="assets/images/parts-list/large_pully_wheel.png" width="800">
+
+## Grey axle
+
+Required quantity: 1
+
+12 Grey axles are required and the printed part provides all 12 in a single print plus 1 spare.
+
+Grey axle 4 (4x15mm)
+
+<img src="assets/images/parts-list/grey_axle.png" width="800">
+
+## Cog wheel
+
+### Top
+
+Required quantity: 2
+
+Cog wheel Z10 (top)
+
+<img src="assets/images/parts-list/cog_wheel_top.png" width="800">
 
 Filament: [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
 
@@ -189,11 +386,13 @@ Print settings:
 
 Flat side of holder on print plate
 
-## Cog Bottom
+### Bottom
 
-Quantities:
+Required quantity: 2
 
-- 2x Cog bottom (or 2x NEMA 17 cog bottom)
+Cog wheel Z10 (bottom)
+
+<img src="assets/images/parts-list/cog_wheel_bottom.png" width="800">
 
 Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
 
@@ -205,18 +404,115 @@ Print settings:
 
 Flat side of holder on print plate
 
-# Cover
+## Gear Wheel
 
-Quantities:
+Required quantity: 2
 
-- 1x Cover
+Gear wheel Z30
 
-Filament: [Easyprint PETG Clear](https://www.3dprima.com/se/filament/easyprint-petg-1-75mm-1-kg-clear/a-23067/)
+<img src="assets/images/parts-list/gear_wheel.png" width="800">
 
-Print settings:
+## Locking washer
 
-- .20mm (Quality)
-- 15% infill
-- No support
+Required quantity: 4
 
-Print with top-side down on the print plate.  If clear filament is not available, print in red.
+Locking washer
+
+<img src="assets/images/parts-list/locking_washer.png" width="800">
+
+## V-Axle
+
+Required quantity: 1
+
+6 V-axles are required and the printed part provides all 6 in a single print.
+
+V-Axle (4x17mm)
+
+<img src="assets/images/parts-list/v_axle.png" width="800">
+
+## 10mm Clip
+
+Required quantity: 4
+
+Clip 10
+
+<img src="assets/images/parts-list/clip_10mm.png" width="800">
+
+# Hubs
+
+## Hub Top
+
+Required quantity: 4
+
+Flat hub 25 (top part)
+
+<img src="assets/images/parts-list/hub_top.png" width="800">
+
+## Hub Bottom
+
+Required quantity: 4
+
+Flat hub 25 (bottom part)
+
+<img src="assets/images/parts-list/hub_base.png" width="800">
+
+# Philips Stepper Motor
+
+Required quantity: 2
+
+The original BBC Buggy motors are Philips ID35 35014 and have the following specifications:
+
+- Voltage: 12V
+- Maximum working torque: 57nMn (5.7Ncm)
+- Holding torque: 85nMn (8.7Ncm)
+- Maximum pull-in rate: 130 steps/sec
+- Current per phase: 240mA (0.96A total)
+- Step angle: 7°3'
+- Steps per revolution: 48
+- Weight 300g
+- Connection: Solder terminals
+
+Physical dimensions diagram:
+
+<img src="assets/images/external/philips_stepper_motor.png" width="800">
+
+# NEMA 17 Stepper Motor
+
+The NEMA 17 motor is a replacement for the original Philips stepper motor.  The following parts allow the NEMA 17 motor to be used as a drop-in (mechanical) replacement for the original motor.
+
+The modern stepper motors for use with Beeb-Bot are NEMA 17 with the following specifications:
+
+- Voltage: 12V
+- Maximum working torque: 
+- Holding torque: 40Ncm
+- Current per phase: 1A
+- Step angle: 1.8°
+- Steps per revolution: 200
+- Weight 285g
+- Connection: JST 6P
+
+Size: 42mm x 42mm x 40mm
+
+## Mount
+
+Required quantity: 2
+
+## Cog top
+
+Required quantity: 2
+
+## Cog base
+
+Required quantity: 2
+
+# Miscellaneous parts
+
+| **Description** | **Quantity** |
+| --- | --- |
+| M4x35mm Screws | 2 |
+| M4x25mm Screws | 4 |
+| M4 Nuts | 6 |
+| M4 Washers | 16 |
+| O-Rings xmm | 2 |
+| Compression springs | 2 |
+| 20mm steel ball | 1 |
