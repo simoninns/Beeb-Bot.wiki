@@ -102,3 +102,27 @@ Insert 20mm steel ball and superglue the base to the top (careful to align slots
 - Support on build plate only
 
 Need to carefully remove support material from 1mm slot on underside of the bottom piece.
+
+# Cog top
+
+- 2x Cog top (or NEMA 17 cog top)
+
+Prusament Jet Black PETG
+
+- .20mm Quality
+- 25% infill (Gyroid)
+- No support
+
+Flat side of holder on print plate
+
+# Cog Bottom
+
+- 2x Cog bottom (or NEMA 17 cog bottom)
+
+[AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+- .20mm Quality
+- 25% infill (Gyroid)
+- No support
+
+Flat side of holder on print plate

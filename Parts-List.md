@@ -330,4 +330,4 @@ The modern stepper motors for use with Beeb-Bot are NEMA 17 with the following s
 - Weight 285g
 - Connection: JST 6P
 
-Size: 4.3x4.3x6cm
+Size: 42mm x 42mm x 40mm
