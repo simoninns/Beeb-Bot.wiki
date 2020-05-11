@@ -618,6 +618,12 @@ Print settings:
 | Compression springs | 2 |
 | 20mm steel ball | 1 |
 
+## Steel Axles
+
+The robot requires two steel axles that are 80mm long and 4mm in diameter.  Lengths of stainless steel can be sourced and then cut to the correct length using a small hacksaw.  When cutting the lengths ensure that the steel rod is protected if gripped in a vice (as the vice can damage the surface).  Usually it is sufficient to simply wrap the steel rod in some kitchen paper towel or similar.
+
+Once cut, round the ends of the axles slightly with a file to make sure there are no sharp edges.
+
 ## O-Rings
 
 The robot uses two O-Rings as tyres on the large pulley wheels.  Recommended specifications are as follows:
