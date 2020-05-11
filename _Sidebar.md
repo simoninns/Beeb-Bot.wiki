@@ -2,7 +2,6 @@
 
 ## Documentation
 - [Parts List](Parts-List)
-- [Printing Guide](Printing-Guide)
 - [Parts Assembly Guide](Parts-Assembly-Guide)
 - [Robot Assembly Guide](Robot-Assembly-Guide)
 
