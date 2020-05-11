@@ -1,4 +1,4 @@
-TBC - This is just notes for now...
+The full design has been printed and tested on the Prusa i3 MK3S 3D printer.  Depending on your print settings and filament the tolerance of the prints may vary.  It is a good idea to print some smaller parts to test the pin/channel fit before printing the whole design.  Print tolerance can be generally adjusted using settings such as the extrusion rate, print speed, etc.  You will need to set up your printer correctly using instructions for the type of printer used.
 
 # Blocks
 
@@ -23,7 +23,7 @@ Print (required plus 1 spare):
 
 [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
 
-- .20mm (Speed)
+- .20mm (Quality)
 - 25% infill (Gyroid)
 - Support on build plate only
 
@@ -37,7 +37,7 @@ Print:
 
 [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
 
-- .20mm (Speed)
+- .20mm (Quality)
 - 25% infill (Gyroid)
 - No support
 
@@ -51,7 +51,7 @@ Print:
 
 [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
 
-- .20mm (Speed)
+- .20mm (Quality)
 - 25% infill (Gyroid)
 - Support on build plate only
 
@@ -84,7 +84,7 @@ Print (required plus 1 spare):
 
 [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
 
-- .20mm (Speed)
+- .20mm (Quality)
 - 100% infill
 - No support
 
@@ -100,7 +100,7 @@ Print:
 
 [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
 
-- .20mm Quality
+- .20mm (Quality)
 - 25% infill (Gyroid)
 - No support
 
@@ -117,7 +117,7 @@ Insert 20mm steel ball and superglue the base to the top (careful to align slots
 
 [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
 
-- .20mm Quality
+- .20mm (Quality)
 - 25% infill (Gyroid)
 - Support on build plate only
 
@@ -133,7 +133,7 @@ Print:
 
 [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
 
-- .20mm Quality
+- .20mm (Quality)
 - 25% infill (Gyroid)
 - Support on build plate only
 
@@ -147,7 +147,7 @@ Print (required plus 1 spare):
 
 [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
 
-- .20mm Quality
+- .20mm (Quality)
 - 25% infill (Gyroid)
 - Support on build plate only
 
@@ -161,7 +161,7 @@ Print part on side with pin slot at top.  Needs some filing to reshape pin after
 
 [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
 
-- .20mm Quality
+- .20mm (Quality)
 - 25% infill (Gyroid)
 - No support
 
@@ -173,7 +173,7 @@ Flat side of holder on print plate
 
 [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
 
-- .20mm Quality
+- .20mm (Quality)
 - 25% infill (Gyroid)
 - No support
 
@@ -185,9 +185,9 @@ Flat side of holder on print plate
 
 [Easyprint PETG Clear](https://www.3dprima.com/se/filament/easyprint-petg-1-75mm-1-kg-clear/a-23067/)
 
-- .20mm Quality
+- .20mm (Quality)
 - 15% infill
 - No support
 
-Print with top-side down on the print plate
+Print with top-side down on the print plate.  If clear filament is not available, print in red.
 - 
