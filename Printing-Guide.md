@@ -1,6 +1,8 @@
 TBC - This is just notes for now...
 
-# 15mm Block and 30mm Block
+# Blocks
+
+## 15mm Block and 30mm Block
 
 Print (required plus 1 spare):
 
@@ -13,7 +15,49 @@ Print (required plus 1 spare):
 - 25% infill (rect.)
 - No support
 
-# 90mm Aluminium Profile and 120mm Aluminium Profile
+## 5mm Block
+
+Print (required plus 1 spare):
+
+- 10x 5mm Block
+
+[AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+- .20mm (Speed)
+- 25% infill (Gyroid)
+- Support on build plate only
+
+Note that the underside groove may bow a little due to bridging during printing and may need to be filed flat slightly in order to smoothly fit on other printed pins.
+
+## 7.5mm Block
+
+Print:
+
+- 2x 7.5mm Block
+
+[AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+- .20mm (Speed)
+- 25% infill (Gyroid)
+- No support
+
+This should be printed on its side so that the channels are at 90 degrees from the print plate.
+
+## V15 Block
+
+Print:
+
+- 2x V15 Block
+
+[AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+- .20mm (Speed)
+- 25% infill (Gyroid)
+- Support on build plate only
+
+# Profiles
+
+## 90mm Aluminium Profile and 120mm Aluminium Profile
 
 Print (required plus 1 spare)
 
@@ -27,9 +71,11 @@ Print (required plus 1 spare)
 - No Support
 - Brim on
 
-Base of profile on print plate
+Base of profile on print plate and print with 0.30mm resolution to speed up printing.
 
-# 30x90mm Single row plate and 15x90mm Single row plate
+# Plates
+
+## 30x90mm Single row plate and 15x90mm Single row plate
 
 Print (required plus 1 spare):
 
@@ -44,7 +90,9 @@ Print (required plus 1 spare):
 
 Flat side of plates on print plate (pins up)
 
-# Ball Caster holder
+# Ball Caster
+
+## Ball Caster holder
 
 Print:
 
@@ -58,35 +106,7 @@ Print:
 
 Flat side of holder on print plate
 
-# Block hinge
-
-Print:
-
-- 1x Block hinge
-
-[AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
-
-- .20mm Quality
-- 25% infill (Gyroid)
-- Support on build plate only
-
-Note: Needs assembly guide
-
-# Small hinge
-
-Print (required plus 1 spare):
-
-- 5x Small hinge
-
-[AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
-
-- .20mm Quality
-- 25% infill (Gyroid)
-- Support on build plate only
-
-Print part on side with pin slot at top.  Needs some filing to reshape pin after removal of support material.
-
-# Ball Caster top and bottom
+## Ball Caster top and bottom
 
 Print:
 
@@ -103,11 +123,43 @@ Insert 20mm steel ball and superglue the base to the top (careful to align slots
 
 Need to carefully remove support material from 1mm slot on underside of the bottom piece.
 
-# Cog top
+# Hinges
+
+## Block hinge
+
+Print:
+
+- 1x Block hinge
+
+[AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+- .20mm Quality
+- 25% infill (Gyroid)
+- Support on build plate only
+
+Note: Needs assembly guide
+
+## Small hinge
+
+Print (required plus 1 spare):
+
+- 5x Small hinge
+
+[AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+- .20mm Quality
+- 25% infill (Gyroid)
+- Support on build plate only
+
+Print part on side with pin slot at top.  Needs some filing to reshape pin after removal of support material.
+
+# Motor cog
+
+## Cog top
 
 - 2x Cog top (or NEMA 17 cog top)
 
-Prusament Jet Black PETG
+[Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
 
 - .20mm Quality
 - 25% infill (Gyroid)
@@ -115,7 +167,7 @@ Prusament Jet Black PETG
 
 Flat side of holder on print plate
 
-# Cog Bottom
+## Cog Bottom
 
 - 2x Cog bottom (or NEMA 17 cog bottom)
 
@@ -126,3 +178,16 @@ Flat side of holder on print plate
 - No support
 
 Flat side of holder on print plate
+
+# Cover
+
+- 1x Cover
+
+[Easyprint PETG Clear](https://www.3dprima.com/se/filament/easyprint-petg-1-75mm-1-kg-clear/a-23067/)
+
+- .20mm Quality
+- 15% infill
+- No support
+
+Print with top-side down on the print plate
+- 
