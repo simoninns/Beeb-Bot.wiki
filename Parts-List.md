@@ -378,6 +378,15 @@ Grey axle 4 (4x15mm)
 
 <img src="assets/images/parts-list/grey_axle.png" width="800">
 
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
+
+- .20mm (Quality)
+- 100% infill
+- No support
+- Brim
+
 ## Gear Wheel
 
 Required quantity: 2
