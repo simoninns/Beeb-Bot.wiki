@@ -412,6 +412,16 @@ Gear wheel Z30
 
 <img src="assets/images/parts-list/gear_wheel.png" width="800">
 
+Filament: [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill (Gyroid)
+- Support on build plate only
+
+Print with the flat side down using support (as the gear edge is bevelled).
+
 ## Locking washer
 
 Required quantity: 4
@@ -480,6 +490,8 @@ Physical dimensions diagram:
 
 The NEMA 17 motor is a replacement for the original Philips stepper motor.  The following parts allow the NEMA 17 motor to be used as a drop-in (mechanical) replacement for the original motor.
 
+Required quantity: 2
+
 The modern stepper motors for use with Beeb-Bot are NEMA 17 with the following specifications:
 
 - Voltage: 12V
@@ -497,13 +509,47 @@ Size: 42mm x 42mm x 40mm
 
 Required quantity: 2
 
+<img src="assets/images/parts-list/nema17_mount.png" width="800">
+
+Filament: [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill (Gyroid)
+- Support on build plate only
+
+Print with the flat side of the mount downwards.
+
 ## Cog top
 
 Required quantity: 2
 
+<img src="assets/images/parts-list/nema17_cog_top.png" width="800">
+
+Filament: [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill (Gyroid)
+- Support on build plate only
+
+Print with the gear side down using support (as the gear edge is bevelled).
+
 ## Cog base
 
 Required quantity: 2
+
+<img src="assets/images/parts-list/nema17_cog_bottom.png" width="800">
+
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill (Gyroid)
+- Support on build plate only
 
 # Miscellaneous parts
 
