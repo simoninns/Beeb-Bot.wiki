@@ -6,7 +6,7 @@ The full design has been printed and tested on the Prusa i3 MK3S 3D printer.  De
 
 ## 120mm Aluminium Profile
 
-Required quantity: 2 (recommended to 1 additional spare)
+Required quantity: 2 (recommended to print 1 additional spare)
 
 A plastic profile based on the original 120mm aluminium profile which is 15x15x120mm in size.  Note that the black end-caps are printed separately and inserted into the ends of the profile (see end-cap part below).
 
@@ -27,11 +27,9 @@ Base of profile on print plate and print with 0.30mm resolution to speed up prin
 
 ## 90mm Aluminium Profile
 
-Required quantity: 10
+Required quantity: 10 (recommended to print 1 additional spare)
 
 A plastic profile based on the original 120mm aluminium profile which is 15x15x90mm in size.  Note that the black end-caps are printed separately and inserted into the ends of the profile (see end-cap part below).
-
-It is recommended to print 11 of these parts to provide a spare.
 
 <img src="assets/images/parts-list/alu_profile_90mm.png" width="800">
 
@@ -50,7 +48,7 @@ Base of profile on print plate and print with 0.30mm resolution to speed up prin
 
 ## Aluminium Profile End-Cap
 
-Required quantity: 24 (Recommanded to print 4 spares)
+Required quantity: 24 (Recommended to print 4 additional spares)
 
 <img src="assets/images/parts-list/alu_profile_endcap.png" width="800">
 
@@ -72,9 +70,7 @@ A part model is provide with 28 end-caps arranged in a tight grid.
 
 ### 15mm Block
 
-Required quantity: 7
-
-It is recommended to print 8 of these parts to provide a spare.
+Required quantity: 7 (recommended to print 1 additional spare)
 
 Building block 15 (15x15x15mm)
 
@@ -90,9 +86,7 @@ Print settings:
 
 ## 30mm Block
 
-Required quantity: 5
-
-It is recommended to print 6 of these parts to provide a spare.
+Required quantity: 5 (recommended to print 1 additional spare)
 
 Building block 30 (15x15x30mm)
 
@@ -568,9 +562,9 @@ Print settings:
 
 The robot uses two O-Rings as tyres on the large pulley wheels.  Recommended specifications are as follows:
 
-Quantity: 2
-Material: Nitrile 70 shore
-AS 568 type number: AS568-226
-Inner dimension: 50.39mm
-Outer dimension: 57.46mm
-Section: 3.53mm
+- Quantity: 2
+- Material: Nitrile 70 shore
+- AS 568 type number: AS568-226
+- Inner dimension: 50.39mm
+- Outer dimension: 57.46mm
+- Section: 3.53mm
