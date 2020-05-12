@@ -66,6 +66,8 @@ Parts should be printed with the large peg downwards (and the pin upwards) using
 
 A part model is provide with 28 end-caps arranged in a tight grid.
 
+End-caps should be attached to the aluminium profiles (glue the caps in place with superglue).
+
 # Blocks
 
 ### 15mm Block
@@ -437,6 +439,8 @@ Print settings:
 - No support
 - Brim
 
+Use a small pair of side-cutters to separate the axles after printing.  Once separated, use the side cutters to remove any left over material from the joins.
+
 ## Gear Wheel
 
 Required quantity: 2
@@ -473,9 +477,7 @@ Print settings:
 
 ## V-Axle
 
-Required quantity: 1
-
-6 V-axles are required and the printed part provides all 6 in a single print.
+Required quantity: 6 (6 parts are contained in a single print file)
 
 V-Axle (4x17mm)
 
@@ -561,9 +563,49 @@ Physical dimensions diagram:
 
 <img src="assets/images/external/philips_stepper_motor.png" width="800">
 
+## Cog wheel (Philips)
+
+### Top
+
+Required quantity: 2
+
+Cog wheel Z10 (top)
+
+<img src="assets/images/parts-list/cog_wheel_top.png" width="800">
+
+Filament: [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill (Gyroid)
+- Support on build plate only
+
+Print with the gear side down using support (as the gear edge is bevelled).  This part is only required when using the Philips stepper motor.
+
+### Bottom (Philips)
+
+Required quantity: 2
+
+Cog wheel Z10 (bottom)
+
+<img src="assets/images/parts-list/cog_wheel_bottom.png" width="800">
+
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill (Gyroid)
+- No support
+
+Print with the knurled knob downwards.   This part is only required when using the Philips stepper motor.
+
 # NEMA 17 Stepper Motor
 
 The NEMA 17 motor is a replacement for the original Philips stepper motor.  The following parts allow the NEMA 17 motor to be used as a drop-in (mechanical) replacement for the original motor.
+
+Note that the NEMA 17 Motor is not electrically equivalent to the original Philips motor and requires different control electronics.
 
 Required quantity: 2
 
@@ -580,44 +622,6 @@ The modern stepper motors for use with Beeb-Bot are NEMA 17 with the following s
 
 Size: 42mm x 42mm x 40mm
 
-## Cog wheel
-
-### Top
-
-Required quantity: 2
-
-Cog wheel Z10 (top)
-
-<img src="assets/images/parts-list/cog_wheel_top.png" width="800">
-
-Filament: [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
-
-Print settings:
-
-- .20mm (Quality)
-- 25% infill (Gyroid)
-- No support
-
-Flat side of holder on print plate
-
-### Bottom
-
-Required quantity: 2
-
-Cog wheel Z10 (bottom)
-
-<img src="assets/images/parts-list/cog_wheel_bottom.png" width="800">
-
-Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
-
-Print settings:
-
-- .20mm (Quality)
-- 25% infill (Gyroid)
-- No support
-
-Flat side of holder on print plate
-
 ## Mount
 
 Required quantity: 2
@@ -632,9 +636,9 @@ Print settings:
 - 25% infill (Gyroid)
 - Support on build plate only
 
-Print with the flat side of the mount downwards.
+Print with the flat side of the mount downwards.  This part is only required when using a NEMA 17 stepper motor.
 
-## Cog top
+## Cog top (NEMA 17)
 
 Required quantity: 2
 
@@ -648,9 +652,9 @@ Print settings:
 - 25% infill (Gyroid)
 - Support on build plate only
 
-Print with the gear side down using support (as the gear edge is bevelled).
+Print with the gear side down using support (as the gear edge is bevelled).  This part is only required when using a NEMA 17 stepper motor.
 
-## Cog base
+## Cog base (NEMA 17)
 
 Required quantity: 2
 
@@ -664,18 +668,25 @@ Print settings:
 - 25% infill (Gyroid)
 - Support on build plate only
 
+This part is only required when using a NEMA 17 stepper motor.
+
 # Miscellaneous parts
 
-## Need to expand description
+## Screws, nuts and washers
+
+The following screws, nuts and washers are required:
+
 | **Description** | **Quantity** |
 | --- | --- |
 | M4x35mm Screws | 2 |
-| M4x25mm Screws (Philips motor) | 4 |
-| M3x8mm Screws (NEMA 17) | 8 |
+| M4x25mm Screws | 4 |
 | M4 Nuts | 6 |
 | M4 Washers | 16 |
-| Compression springs | 2 |
-| 20mm steel ball | 1 |
+| M3x8mm Hex Screws (NEMA 17 only) | 8 |
+
+## 20mm steel ball
+
+A 20mm diameter steel ball is required for the ball caster assembly. Please see the [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-ball-caster) for details.
 
 ## Steel Axles
 
@@ -693,3 +704,7 @@ The robot uses two O-Rings as tyres on the large pulley wheels.  Recommended spe
 - Inner dimension: 50.39mm
 - Outer dimension: 57.46mm
 - Section: 3.53mm
+
+## Compression springs
+
+The mini-switches require compression springs for assembly.  Please see the [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-mini-switches) for details.
