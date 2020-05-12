@@ -266,7 +266,7 @@ See [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-G
 
 # Ball Caster
 
-Note that the ball caster is printed as 3 separate parts and requires assembly before use in the model.
+Note that the ball caster is printed as 3 separate parts and requires assembly before use in the model. See the [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-ball-caster) for more details.
 
 ## Ball Caster holder
 
@@ -298,7 +298,7 @@ Print settings:
 - 25% infill (Gyroid)
 - Support on build plate only
 
-Need to carefully remove support material from 1mm slot on underside of the base piece to ensure a good fit.  See [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-ball-caster)
+Need to carefully remove support material from 1mm slot on underside of the base piece to ensure a good fit.
 
 ## Ball Caster top
 
@@ -314,15 +314,13 @@ Print settings:
 - 25% infill (Gyroid)
 - Support on build plate only
 
-See [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-ball-caster)
-
 # Mini-Switch
 
 Required quantity: 2
 
 Mini-Switch maximum 1 Amp (30x15x7.5mm)
 
-Note that the mini-switch is printed as 3 separate parts and requires assembly before use in the model.
+Note that the mini-switch is printed as 3 separate parts and requires assembly before use in the model. See the [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-mini-switches) for details.
 
 ## Base
 
@@ -330,11 +328,43 @@ Required quantity: 2
 
 <img src="assets/images/parts-list/mini_switch_base.png" width="800">
 
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
+
+- .20mm (Quality)
+- 100% infill
+- No support
+
 ## Top
 
 Required quantity: 2
 
 <img src="assets/images/parts-list/mini_switch_top.png" width="800">
+
+Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
+
+Print settings:
+
+- .20mm (Quality)
+- 100% infill
+- No support
+
+## Plunger
+
+Required quantity: 2
+
+<img src="assets/images/parts-list/mini_switch_plunger.png" width="800">
+
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill
+- No support
+
+Print with the flat wide side of the plunger down (with the 2 small tabs on the top).
 
 # Drive chain
 
@@ -342,11 +372,23 @@ Required quantity: 4 (80 links in total)
 
 <img src="assets/images/parts-list/drive_chain.png" width="800">
 
-The drive chain is printed 'in place' with 20 links per instance (therefore 2 instances are needed for each chain of 40 links).
+The drive chain is printed 'in place' with 20 links per instance (therefore 2 instances are needed for each chain of 40 links).  The drive chain is slightly wider than the original BBC Buggy part to make it easier to print.
+
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill
+- No support
+
+Once printed carefully remove the support material.  Then flex each link to ensure free movement.
 
 # Cover
 
 Required quantity: 1
+
+<img src="assets/images/parts-list/cover.png" width="800">
 
 Filament: [Easyprint PETG Clear](https://www.3dprima.com/se/filament/easyprint-petg-1-75mm-1-kg-clear/a-23067/)
 
@@ -367,6 +409,14 @@ Required quantity: 2
 Large pulley wheel, 60mm in diameter and 5.5mm high
 
 <img src="assets/images/parts-list/large_pully_wheel.png" width="800">
+
+Filament: [AddNorth Red PETG](https://addnorth.com/sv/shop/product/ANPE17RED)
+
+Print settings:
+
+- .20mm (Quality)
+- 25% infill
+- Support on build plate only
 
 ## Grey axle
 
