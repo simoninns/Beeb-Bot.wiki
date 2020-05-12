@@ -6,7 +6,7 @@ The mini-switches are assembled from 5 separate parts (including the spring and 
 
 ## Preparing the microswitch
 
-Before assembling the microswitch's metal lever must be trimmed so it is as wide as the switch's case when depressed.  This will prevent the level from catching on the outside of the mini-switch's case.  Please see the following picture for details:
+Before assembling the microswitch's metal lever must be trimmed so it is as wide as the switch's case when depressed.  This will prevent the lever from catching on the outside of the mini-switch's case.  Please see the following picture for details:
 
 Add a picture here
 

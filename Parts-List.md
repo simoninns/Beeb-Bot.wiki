@@ -2,6 +2,8 @@ This guide highlights the various parts required to build Beeb-Bot and the speci
 
 The full design has been printed and tested on the Prusa i3 MK3S 3D printer.  Depending on your print settings and filament the tolerance of the prints may vary.  It is a good idea to print some smaller parts to test the pin/channel fit before printing the whole design.  Print tolerance can be generally adjusted using settings such as the extrusion rate, print speed, etc.  You will need to set up your printer correctly using instructions for the type of printer used.
 
+<img src="assets/images/parts-list/Beeb_Bot_Parts.jpg" width="800">
+
 # Aluminium Profiles
 
 ## 120mm Aluminium Profile
