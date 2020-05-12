@@ -1,6 +1,30 @@
 # Assembling the mini-switches
 
+The mini-switches are assembled from 5 separate parts (including the spring and microswitch).  The general assembly is shown in the following diagram:
+
 <img src="assets/images/diagrams/mini_switch_exploded.png" width="800">
+
+## Preparing the microswitch
+
+Before assembling the microswitch's metal lever must be trimmed so it is as wide as the switch's case when depressed.  This will prevent the level from catching on the outside of the mini-switch's case.  Please see the following picture for details:
+
+Add a picture here
+
+Two wires should be soldered onto the switch before it is inserted into the mini-switch case as shown in the following picture:
+
+Add a picture here
+
+## General assembly
+
+Start by fitting the red plunger. Note that the plunger has two guides which fit into the slots provided by the bottom part of the case.  The plunger should be inserted at a slight angle and then rotated down into the slots.
+
+Next insert the microswitch by first threading the wires through the available holes in the mini-switch base.  Ensure that the switch lever is pointing in the correct direction (as shown in the diagram above).
+
+The compression spring should then be fitted to the base of the plunger.  Using a small pair of pliers, ensure that the spring is correctly located onto the holder on the side of the mini-switch base.  See the following picture for details:
+
+Add a picture here
+
+Place a small amount of superglue along the recessed parts of the mini-switch bottom case's upper lip as well as a small amount on the top of the microswitch, then insert the top part of the case into the recesses.  Press firmly until the glue is set.
 
 # Assembling the block hinge
 
