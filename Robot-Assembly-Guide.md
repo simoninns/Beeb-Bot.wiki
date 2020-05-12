@@ -275,6 +275,8 @@ Fit 2 washers on each axle (sub assembly 9) and insert the wheel sub assemblies 
 
 The wheel track width (centre to centre) should be approximately 164mm. If it is very different from this figure, you have probably assembled the Buggy incorrectly. Finer adjustments can be made when the Buggy is tested.
 
+Note: The wheels should turn with just a little resistance.  If the wheels are stiff, use a 4mm drill bit (either by hand or using pliers) and twist it through the axle mounts to clear out any unwanted material.
+
 <img src="assets/images/assembly-guide/assembly_step_9.png" width="800">
 
 # Motors, Bumpers and Miscellaneous Assembly
