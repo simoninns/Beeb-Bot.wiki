@@ -72,7 +72,7 @@ Assemble 1 15mm block (B) to the inner side of the first 15mm block on each prof
 
 Assemble 1 small hinge (M) into the bottom end of the front groove of the aluminium profile, so that the moveable flap pivots at the top of the hinge.
 
-Check the assembly with the diagram below to ensure it is correct.
+Check the assembly with the diagram below to ensure it is correct.  Pay care attention to the orientation of the 15mm blocks, they must be aligned so the wheel axle can slide through (on the opposite side from the hinges).
 
 Diagram: Front vertical legs, left and right hand:
 
@@ -96,6 +96,8 @@ Assemble the 30mm block (A) into the bottom end of the inner groove of the left 
 
 Assemble the remaining 5mm block (E) into the bottom end of the inner groove of the right vertical leg, making the groove in the block parallel with the aluminium profile.
 
+Pay careful attention to the orientation of the 15mm blocks, they must be aligned so the motor mounting screws can go through parallel to the 30mm block.  The 30mm block must be orientated so the ball caster mounting screw can go through parallel to the aluminium profile.
+
 Diagram: Rear vertical legs, left and right hand:
 
 <img src="assets/images/assembly-guide/4_rear_vertical_legs.png" width="800">
@@ -113,6 +115,8 @@ You will need:
 Assemble 1 15x90mm single row plate (J) into top groove of each aluminium profile. Assemble 1 30mm link (G) into front of lower groove of each section.
 
 Assemble 1 30mm block (A) into the 30mm link (G) at one end of the aluminium profile with the groove in the end of the block aligned across the width of the profile and facing away from the end. (See diagram).
+
+Pay careful attention to the orientation of the 30mm blocks, they must be aligned so the motor mounting screws can go through perpendicular to the aluminum profile.
 
 Diagram: Upper side members, left and right hand:
 
@@ -161,6 +165,8 @@ You will need:
 | 2 | M4 Washers | * |
 
 Assemble the 30mm block (A) into the 15x90mm single row plate (J) with the 30mm block at one end of the plate and the groove in the end of the 30mm block aligned across the width of the plate, and facing away from the end. See diagram below to check assembly.
+
+Pay careful attention to the orientation of the 30mm block, it must be aligned so the ball caster mounting screw can go through perpendicular to the plate. 
 
 The other parts in this sub-assembly step will be added to the main frame assembly later.
 
