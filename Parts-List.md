@@ -708,3 +708,7 @@ The robot uses two O-Rings as tyres on the large pulley wheels.  Recommended spe
 ## Compression springs
 
 The mini-switches require compression springs for assembly.  Please see the [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-mini-switches) for details.
+
+## Micro-switches
+
+Two micro-switches are required for the assembly of the mini-switches.  The microswitch is a sub-miniature snap action switch from Multicomp, part number DM1-01P-30-3.  The datasheet for the microswitch is available [here](assets/pdf/microswitch.pdf).  Please see the [assembly guide](https://github.com/simoninns/Beeb-Bot/wiki/Parts-Assembly-Guide#assembling-the-mini-switches) for details.
