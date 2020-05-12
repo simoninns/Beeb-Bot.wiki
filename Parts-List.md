@@ -384,7 +384,7 @@ Print settings:
 
 - .20mm (Quality)
 - 25% infill
-- No support
+- Support on build plate only
 
 Once printed carefully remove the support material.  Then flex each link to ensure free movement.
 
