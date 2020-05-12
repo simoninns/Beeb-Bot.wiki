@@ -4,6 +4,10 @@ The full design has been printed and tested on the Prusa i3 MK3S 3D printer.  De
 
 <img src="assets/images/parts-list/Beeb_Bot_Parts.jpg" width="800">
 
+After printing parts, check that they slide firmly together (i.e. the pins and channels are the correct width and shape).  There should be some resistance but, if it's hard to move parts, use a small flat file to flatten the edges of the pins a little until the part fits correctly.
+
+Note that, due to updates to the project code, parts shown on this page may vary slightly from the printed models.
+
 # Aluminium Profiles
 
 ## 120mm Aluminium Profile
