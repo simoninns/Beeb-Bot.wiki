@@ -1,1 +1,1 @@
-TBC
+The Beeb-Bot project is entirely open-hardware and software, so there is no charge for downloading or using the project's files/designs.  If you'd like to say thanks to the author then you are welcome to make a donation.  A donation is provided on the author's website [www.waitingforfriday.com](https://www.waitingforfriday.com) - simply click the paypal donation button and follow the instructions.

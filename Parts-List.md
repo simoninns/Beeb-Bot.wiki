@@ -60,7 +60,7 @@ Base of profile on print plate and print with 0.30mm resolution to speed up prin
 
 Required quantity: 24 (Recommended to print 4 additional spares)
 
-STL Filename: alu_profile_endcap.stl
+STL Filename: alu_profile_endcap_x1.stl / alu_profile_endcap_x28.stl
 
 <img src="assets/images/parts-list/alu_profile_endcap.png" width="800">
 
