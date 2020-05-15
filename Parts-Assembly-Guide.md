@@ -4,6 +4,8 @@ The 2 mini-switches are each assembled from 5 separate parts (including the spri
 
 <img src="assets/images/diagrams/mini_switch_exploded.png" width="800">
 
+Two micro-switches are required for the assembly of the mini-switches.  The microswitch is a sub-miniature snap action switch from Multicomp, part number DM1-01P-30-3.  The datasheet for the microswitch is available [here](assets/pdf/microswitch.pdf).
+
 ## Preparing the microswitch
 
 Before assembling the microswitch's metal lever must be trimmed so it is as wide as the switch's case when depressed.  This will prevent the lever from catching on the outside of the mini-switch's case.  Please see the following picture for details (the switch on the left is trimmed, the right switch is the original):
