@@ -52,6 +52,6 @@ Once assembled ensure that the hinge can rotate (the rotation should be quite st
 
 # Assembling the ball-caster
 
-Carefully clear out any remaining support material from the base of the ball caster (use a small flat-ended screwdriver if necessary - be careful of your fingers!).  Insert the 20mm steel ball into the base of the ball-caster.  Put some superglue in the recess of the ball caster bottom and place the bottom piece onto the top piece being careful to align the two parts.
+Carefully clear out any remaining support material from the base of the ball caster (use a small flat-ended screwdriver if necessary - be careful of your fingers!).  Insert the 20mm steel ball into the base of the ball-caster.  Put some superglue in the recess of the ball caster bottom (if required, the parts should fit together tightly without glue) and place the bottom piece onto the top piece being careful to align the two parts.
 
 <img src="assets/images/diagrams/ball_caster_exploded.png" width="800">
