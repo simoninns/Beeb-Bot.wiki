@@ -199,6 +199,10 @@ Fit the large pulley wheels to one end of each axle (N) so that the top of the h
 
 Fit two locking washers (L) to each axle and then the gear wheel so that the flat sides of the large pulley wheel hub and gear hub face each other. Fix the large pulley wheels to the gear wheels by pushing the V-axles (K) through the holes provided. Tighten the large pulley wheels and gear wheels to the axles by grasping the top of both hubs (wing nuts) in opposite hands and tightening against each other.
 
+The following diagram shows a close up of the correct assembly as described above:
+
+<img src="assets/images/assembly-guide/9_driving_wheels_assembly_closeup.png" width="800">
+
 The remaining 10mm clips (P) and washers will be assembled later.
 
 Diagram: Driving wheels assembly:
