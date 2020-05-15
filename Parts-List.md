@@ -14,6 +14,8 @@ Note that, due to updates to the project code, parts shown on this page may vary
 
 Required quantity: 2 (recommended to print 1 additional spare)
 
+STL Filename: alu_profile_120mm.stl
+
 A plastic profile based on the original 120mm aluminium profile which is 15x15x120mm in size.  Note that the black end-caps are printed separately and inserted into the ends of the profile (see end-cap part below).
 
 <img src="assets/images/parts-list/alu_profile_120mm.png" width="800">
@@ -35,6 +37,8 @@ Base of profile on print plate and print with 0.30mm resolution to speed up prin
 
 Required quantity: 10 (recommended to print 1 additional spare)
 
+STL Filename: alu_profile_90mm.stl
+
 A plastic profile based on the original 120mm aluminium profile which is 15x15x90mm in size.  Note that the black end-caps are printed separately and inserted into the ends of the profile (see end-cap part below).
 
 <img src="assets/images/parts-list/alu_profile_90mm.png" width="800">
@@ -55,6 +59,8 @@ Base of profile on print plate and print with 0.30mm resolution to speed up prin
 ## Aluminium Profile End-Cap
 
 Required quantity: 24 (Recommended to print 4 additional spares)
+
+STL Filename: alu_profile_endcap.stl
 
 <img src="assets/images/parts-list/alu_profile_endcap.png" width="800">
 
@@ -80,6 +86,8 @@ End-caps should be attached to the aluminium profiles (glue the caps in place wi
 
 Required quantity: 7 (recommended to print 1 additional spare)
 
+STL Filename: block_15mm.stl
+
 Building block 15 (15x15x15mm)
 
 <img src="assets/images/parts-list/block_15mm.png" width="800">
@@ -96,6 +104,8 @@ Print settings:
 
 Required quantity: 5 (recommended to print 1 additional spare)
 
+STL Filename: block_30mm.stl
+
 Building block 30 (15x15x30mm)
 
 <img src="assets/images/parts-list/block_30mm.png" width="800">
@@ -111,6 +121,8 @@ Print settings:
 ## 5mm Block
 
 Required quantity: 9
+
+STL Filename: block_5mm.stl
 
 Building block 5 (15x15x5mm)
 
@@ -130,6 +142,8 @@ Note that the underside groove may bow a little due to bridging during printing 
 
 Required quantity: 2
 
+STL Filename: block_7p5mm.stl
+
 Building block 7.5 (15x15x7.5mm)
 
 <img src="assets/images/parts-list/block_7p5mm.png" width="800">
@@ -147,6 +161,8 @@ This should be printed on its side so that the channels are at 90 degrees from t
 ## V15 Block
 
 Required quantity: 2
+
+STL Filename: block_v15.stl
 
 Building block V15 corner (15x15x15mm)
 
@@ -166,6 +182,8 @@ Print settings:
 
 Required quantity: 2
 
+STL Filename: plate_sr_30x90mm.stl
+
 Building plate 30x90mm red with pins
 
 <img src="assets/images/parts-list/build_plate_30x90_single.png" width="800">
@@ -183,6 +201,8 @@ Flat side of plates on print plate (pins up)
 ## 15x90mm Single row plate
 
 Required quantity: 5
+
+STL Filename: plate_sr_15x90mm.stl
 
 Building plate 15x90 red with pins
 
@@ -204,6 +224,8 @@ Flat side of plates on print plate (pins up)
 
 Required quantity: 6
 
+STL Filename: link_15mm.stl
+
 Link 15
 
 <img src="assets/images/parts-list/link_15mm.png" width="800">
@@ -220,6 +242,8 @@ Print settings:
 ## 30mm Link
 
 Required quantity: 4
+
+STL Filename: link_30mm.stl
 
 Link 30
 
@@ -240,6 +264,8 @@ Print settings:
 
 Required quantity: 4
 
+STL Filename: hinge_small.stl
+
 Hinge
 
 <img src="assets/images/parts-list/hinge_small.png" width="800">
@@ -257,6 +283,8 @@ Print part on side with pin slot at top.  Needs some filing to reshape pin after
 ## Hinged block
 
 Required quantity: 1
+
+STL Filename: hinge_block.stl
 
 Hinged block (15x15x45mm).  Note: The hinged block has several sub-parts that must be assembled before use in the model.
 
@@ -280,6 +308,8 @@ Note that the ball caster is printed as 3 separate parts and requires assembly b
 
 Required quantity: 1
 
+STL Filename: ball_caster_holder.stl
+
 <img src="assets/images/parts-list/ball_caster_holder.png" width="800">
 
 Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
@@ -296,6 +326,8 @@ Flat side of holder on print plate
 
 Required quantity: 1
 
+STL Filename: ball_caster_base.stl
+
 <img src="assets/images/parts-list/ball_caster_base.png" width="800">
 
 Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
@@ -311,6 +343,8 @@ Need to carefully remove support material from 1mm slot on underside of the base
 ## Ball Caster top
 
 Required quantity: 1
+
+STL Filename: ball_caster_top.stl
 
 <img src="assets/images/parts-list/ball_caster_top.png" width="800">
 
@@ -334,6 +368,8 @@ Note that the mini-switch is printed as 3 separate parts and requires assembly b
 
 Required quantity: 2
 
+STL Filename: mini_switch_base.stl
+
 <img src="assets/images/parts-list/mini_switch_base.png" width="800">
 
 Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
@@ -348,6 +384,8 @@ Print settings:
 
 Required quantity: 2
 
+STL Filename: mini_switch_top.stl
+
 <img src="assets/images/parts-list/mini_switch_top.png" width="800">
 
 Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17LGR)
@@ -361,6 +399,8 @@ Print settings:
 ## Plunger
 
 Required quantity: 2
+
+STL Filename: mini_switch_plunger.stl
 
 <img src="assets/images/parts-list/mini_switch_plunger.png" width="800">
 
@@ -377,6 +417,8 @@ Print with the flat wide side of the plunger down (with the 2 small tabs on the 
 # Drive chain
 
 Required quantity: 4 (80 links in total)
+
+STL Filename: chain_20links.stl
 
 <img src="assets/images/parts-list/drive_chain.png" width="800">
 
@@ -396,6 +438,8 @@ Once printed carefully remove the support material.  Then flex each link to ensu
 
 Required quantity: 1
 
+STL Filename: cover.stl
+
 <img src="assets/images/parts-list/cover.png" width="800">
 
 Filament: [Easyprint PETG Clear](https://www.3dprima.com/se/filament/easyprint-petg-1-75mm-1-kg-clear/a-23067/)
@@ -414,6 +458,8 @@ Print with top-side down on the print plate.  If clear filament is not available
 
 Required quantity: 2
 
+STL Filename: large_pulley_wheel.stl
+
 Large pulley wheel, 60mm in diameter and 5.5mm high
 
 <img src="assets/images/parts-list/large_pully_wheel.png" width="800">
@@ -429,6 +475,8 @@ Print settings:
 ## Grey axle
 
 Required quantity: 1
+
+STL Filename: grey_axle_x13.stl
 
 12 Grey axles are required and the printed part provides all 12 in a single print plus 1 spare.
 
@@ -451,6 +499,8 @@ Use a small pair of side-cutters to separate the axles after printing.  Once sep
 
 Required quantity: 2
 
+STL Filename: gear_wheel.stl
+
 Gear wheel Z30
 
 <img src="assets/images/parts-list/gear_wheel.png" width="800">
@@ -469,6 +519,8 @@ Print with the flat side down using support (as the gear edge is bevelled).
 
 Required quantity: 4
 
+STL Filename: locking_washer.stl
+
 Locking washer
 
 <img src="assets/images/parts-list/locking_washer.png" width="800">
@@ -484,6 +536,8 @@ Print settings:
 ## V-Axle
 
 Required quantity: 6 (6 parts are contained in a single print file)
+
+STL Filename: v_axle_x6.stl
 
 V-Axle (4x17mm)
 
@@ -503,6 +557,8 @@ The V-Axles have one flat side and should be printed on the flat sides with the 
 
 Required quantity: 4
 
+STL Filename: clip_10mm.stl
+
 Clip 10
 
 <img src="assets/images/parts-list/clip_10mm.png" width="800">
@@ -521,6 +577,8 @@ Print settings:
 
 Required quantity: 4
 
+STL Filename: hub_top.stl
+
 Flat hub 25 (top part)
 
 <img src="assets/images/parts-list/hub_top.png" width="800">
@@ -536,6 +594,8 @@ Print settings:
 ## Hub Bottom
 
 Required quantity: 4
+
+STL Filename: hub_bottom.stl
 
 Flat hub 25 (bottom part)
 
@@ -575,6 +635,8 @@ Physical dimensions diagram:
 
 Required quantity: 2
 
+STL Filename: philips_cog_wheel_top.stl
+
 Cog wheel Z10 (top)
 
 <img src="assets/images/parts-list/cog_wheel_top.png" width="800">
@@ -592,6 +654,8 @@ Print with the gear side down using support (as the gear edge is bevelled).  Thi
 ### Bottom (Philips)
 
 Required quantity: 2
+
+STL Filename: philips_cog_wheel_bottom.stl
 
 Cog wheel Z10 (bottom)
 
@@ -632,6 +696,8 @@ Size: 42mm x 42mm x 40mm
 
 Required quantity: 2
 
+STL Filename: nema17_mount.stl
+
 <img src="assets/images/parts-list/nema17_mount.png" width="800">
 
 Filament: [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
@@ -648,6 +714,8 @@ Print with the flat side of the mount downwards.  This part is only required whe
 
 Required quantity: 2
 
+STL Filename: nema17_cog_wheel_top.stl
+
 <img src="assets/images/parts-list/nema17_cog_top.png" width="800">
 
 Filament: [Prusament Jet Black PETG](https://shop.prusa3d.com/en/prusament/802-prusament-petg-jet-black-1kg.html)
@@ -663,6 +731,8 @@ Print with the gear side down using support (as the gear edge is bevelled).  Thi
 ## Cog base (NEMA 17)
 
 Required quantity: 2
+
+STL Filename: nema17_cog_wheel_bottom.stl
 
 <img src="assets/images/parts-list/nema17_cog_bottom.png" width="800">
 
