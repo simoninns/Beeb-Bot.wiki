@@ -5,7 +5,7 @@
 - [Parts Assembly Guide](Parts-Assembly-Guide)
 - [Robot Assembly Guide](Robot-Assembly-Guide)
 - [OpenSCAD Source Guide](OpenSCAD-Source)
-- [Photographs](Photographs.md)
+- [Photographs](Photographs)
 
 ## Support
 - [Submitting a bug report](Submitting-a-bug-report)
