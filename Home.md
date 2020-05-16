@@ -37,3 +37,4 @@ The following documentation is available from the wiki:
 - [Parts List](Parts-List) - The available parts including pictures, descriptions and printing information
 - [Parts Assembly Guide](Parts-Assembly-Guide) - A guide to assembling the printed parts
 - [Robot Assembly Guide](Robot-Assembly-Guide) - A guide to constructing the Beeb-Bot
+- [OpenSCAD Source Guide](OpenSCAD-Source) - A guide to using the OpenSCAD source code
