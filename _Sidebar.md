@@ -4,6 +4,7 @@
 - [Parts List](Parts-List)
 - [Parts Assembly Guide](Parts-Assembly-Guide)
 - [Robot Assembly Guide](Robot-Assembly-Guide)
+- [OpenSCAD Source Guide](openscad-source)
 
 ## Support
 - [Submitting a bug report](Submitting-a-bug-report)
