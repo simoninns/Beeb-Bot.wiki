@@ -196,7 +196,7 @@ Print settings:
 - 100% infill
 - No support
 
-Flat side of plates on print plate (pins up)
+Flat side of plates on print plate (pins up).  Note that it's usually ok to print these with 25% infill but that can make the pins a little weaker (so be careful to file them a little if insertion is stiff to avoid snapping the pins).
 
 ## 15x90mm Single row plate
 
@@ -216,7 +216,7 @@ Print settings:
 - 100% infill
 - No support
 
-Flat side of plates on print plate (pins up)
+Flat side of plates on print plate (pins up).   Note that it's usually ok to print these with 25% infill but that can make the pins a little weaker (so be careful to file them a little if insertion is stiff to avoid snapping the pins).
 
 # Links
 
@@ -489,7 +489,7 @@ Filament: [AddNorth Light Grey PETG](https://addnorth.com/en/shop/product/ANPE17
 Print settings:
 
 - .20mm (Quality)
-- 100% infill
+- 25% infill
 - No support
 - Brim
 

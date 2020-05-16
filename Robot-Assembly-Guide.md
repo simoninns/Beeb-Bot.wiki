@@ -8,6 +8,8 @@
 
 When 15mm links (F) or 30mm links (G) are assembled to an aluminium profile, always fit with the flat side outwards and the round side in the groove.
 
+Be careful with the orientation of th 15mm and 30mm blocks - both are used to later fit the motors and ball caster.  The orientation of the slot at the bottom of the block is important as it will allow the mounting screws (and axles) to fit to the frame.  If you get the orientation wrong you will need to disassemble the robot to correct it.
+
 ## Sub-Assembly 1 - Chassis: lower front cross member
 
 You will need:
@@ -259,7 +261,7 @@ Fit the rear lower member  (sub-assembly 7) between the left and right lower sid
 
 Slide the building block (A) on the left rear vertical leg upwards a couple of centimetres. Slide the free end of building plate (J) from sub assembly 8 into the rear groove of the building block. This can be done by bending the building plate (J) slightly backwards.
 
-Slide the building blocks (A) and building plate (J} down again, engaging the end of the right hand block in the red building block (E) which should be at the bottom of the right rear vertical leg. See the diagram below for the correct assembly of the ball caster.
+Slide the building blocks (A) and building plate (J) down again, engaging the end of the right hand block in the red building block (E) which should be at the bottom of the right rear vertical leg. See the diagram below for the correct assembly of the ball caster.
 
 Diagram: Ball caster assembly:
 
@@ -315,7 +317,7 @@ Fit the chains round both gear wheels and cogs and join the ends of the chains t
 
 ## Step 2 - Bumpers (Building plates (H))
 
-Assembling the bumpers can be a tittle tricky. Put the Buggy upside down with lhe ball caster towards you and the wheels away from you. Fit the right bumper first (on the left as you look at it). The pegs on the building plate go towards the top of the Buggy (now underneath). Fit the inside hinge to the end peg of  the building plate, best done by bending the building plate slightly backwards. Fit the outside hinge to the third peg from the other end of the building plate.
+Assembling the bumpers can be a tittle tricky - make sure you assemble the bumpers in the correct order - or you will not be able to fit them. Put the Buggy upside down with the ball caster towards you and the wheels away from you. Fit the right bumper first (on the left as you look at it). The pegs on the building plate go towards the top of the Buggy (now underneath). Fit the inside hinge to the end peg of  the building plate, best done by bending the building plate slightly backwards. Fit the outside hinge to the third peg from the other end of the building plate.
 
 The left bumper can now be assembled (on lhe right as you look at it). Fit the inside hinge to the first peg on the building plate. then slide the hinge to your right in order to attach the remaining hinge to the third peg from the end. This is best done by squeezing the building plate and hinge together until the peg can be inserted.
 
