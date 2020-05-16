@@ -8,7 +8,7 @@
 
 When 15mm links (F) or 30mm links (G) are assembled to an aluminium profile, always fit with the flat side outwards and the round side in the groove.
 
-Be careful with the orientation of th 15mm and 30mm blocks - both are used to later fit the motors and ball caster.  The orientation of the slot at the bottom of the block is important as it will allow the mounting screws (and axles) to fit to the frame.  If you get the orientation wrong you will need to disassemble the robot to correct it.
+Be careful with the orientation of the 15mm and 30mm blocks - both are used to later fit the motors and ball caster.  The orientation of the slot at the bottom of the block is important as it will allow the mounting screws (and axles) to fit to the frame.  If you get the orientation wrong you will need to disassemble the robot to correct it.
 
 ## Sub-Assembly 1 - Chassis: lower front cross member
 
@@ -168,7 +168,7 @@ You will need:
 
 Assemble the 30mm block (A) into the 15x90mm single row plate (J) with the 30mm block at one end of the plate and the groove in the end of the 30mm block aligned across the width of the plate, and facing away from the end. See diagram below to check assembly.
 
-Pay careful attention to the orientation of the 30mm block, it must be aligned so the ball caster mounting screw can go through perpendicular to the plate. 
+Pay careful attention to the orientation of the 30mm block, it must be aligned so the ball caster mounting screw can go through parallel to the plate. 
 
 The other parts in this sub-assembly step will be added to the main frame assembly later.
 
