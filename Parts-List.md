@@ -682,7 +682,7 @@ Required quantity: 2
 The modern stepper motors for use with Beeb-Bot are NEMA 17 with the following specifications:
 
 - Voltage: 12V
-- Maximum working torque: 
+- 5mm Shaft (D-profile) 
 - Holding torque: 40Ncm
 - Current per phase: 1A
 - Step angle: 1.8°
@@ -744,7 +744,7 @@ Print settings:
 - 25% infill (Gyroid)
 - Support on build plate only
 
-This part is only required when using a NEMA 17 stepper motor.
+This part is only required when using a NEMA 17 stepper motor.  This part is designed to fit to a 5mm shaft with a 'D' profile.
 
 # Miscellaneous parts
 
